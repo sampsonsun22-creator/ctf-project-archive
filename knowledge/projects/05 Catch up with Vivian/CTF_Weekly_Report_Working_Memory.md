@@ -1,5 +1,23 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-11-29｜11 月 23–27 日周报复核与下周重点
+
+- **汇报原则。** Vivian 版写实际工作产出、对业务的影响和待决定事项。Sampson 要求以 CAPEX 签收、准确率内部初步对齐等结果呈现进度，省去会次数量。拟议排期注明状态，沿用本周进展、风险及依赖、下周重点三栏。
+- **AI Sales Forecast。** Finance 与 ICC 已初步对齐准确率评估的预测版本、同店范围和实际 RSV 比较口径。供应商仍需确认样本、评分与重复运行容差。后续安排门店调整、Dummy Store 与 RMIP 专题，核蓝图初稿与财务审阅窗口。
+- **Planning Tool。** 一期 CAPEX 已签收，其他模块由原提报人按 Issue Log 及脚本截图进系统复测，争取 12/1 收反馈。总体 UAT 签收取决于实测结果。IT CAPEX 四笔付款默认月份仍待业务确认，大部分增强需求记录为二期候选。Actual 上传跟随统一 FP&A 计划，初版 9+3 用于 FY28 Budget 比较。
+- **DSC／三方会。** 内地业务认可一期 MFP／OTB 问题的处理及库存差异原因，DP 联测项与试运行准备单列。港澳／海外以 12/2 为 UAT 目标，生产准入后续确认。下周跨项目首要事项为 **举行 12/3 三方会**，推进端到端交接、数据粒度与责任对齐，重点关注 DSC OTB、期末库存与 Planning Tool 财务输入。会后按共同结论细化 12/8 版本发布与错峰议程。
+
+依据：[已复核英文周报](https://chatgpt.com/library?file_id=libfile_fde3_f-ee9b595744f48191a3ddeb07a17d251c_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [Vivian 上传口径回复](https://chatgpt.com/library?file_id=libfile_fde3_f-54fd59c4a5108191932f3f7dc803f26c_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [五项目共享工作记忆](https://chatgpt.com/library?file_id=libfile_fde3_f-4feb1ed9ec848191a90509691f99d7af_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+## 2026-11-26｜组合周报与 Vivian 跟进的最新口径
+
+- **AI Sales Forecast。** 将需求调研后的事实、供应商排期草案和管理层签核拆开写。2027-01-21 不可作财务签核承诺日，1 月初稿先预审，管理层详审另排。准确率专题已延后，要随数据粒度、初步模型验证与三系统进展再约。
+- **Planning Tool。** 分开汇报 12/1 本轮 UAT 复测书面回执、后续 UAT 正式签收、培训准备和 Dry Run。12/21、12/22、12/29 是工作排期。FY27 9+3F 的流程按角色、提交对账、锁版合并和授权更正讲清楚，工作日历另列。
+- **DSC。** PMO 的 11/20 截点进度须带日期。MFP／OTB 回测差异、Go／No-Go 与市场验收从各自证据确认。组合更新需带出库存成本和周转口径对 Planning Tool 财务测算的依赖。
+- **三系统。** Warm-up 总结及两个内部占位已发，外部人员补邀待名单。跟踪 11/27 名单、11/30 问题及建议、12/2 会前汇总。12/3 先看端到端 I/O 与粒度，12/8 再做版本和错峰过渡。架构与数据集成由 ICC 牵头，Finance 带业务流程及财务决策输入，流程图和共同数据字典继续跟踪签认。
+
+依据：[五项目共享工作记忆](https://chatgpt.com/library?file_id=libfile_fde3_f-4feb1ed9ec848191a90509691f99d7af_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [11月26日一期复测与协作纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-5d83a1d8fb688191bf99ea54263710d9_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [三系统会后书面口径](https://chatgpt.com/library?file_id=libfile_fde3_f-1870096ec7908191b222a729a754d83a_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
 更新日期：2026年10月13日。适用人：Sampson，周大福 Finance System Manager。用途：下次编制财务系统组合周报、Vivian Catch-up 纪要或行动项前，读取本页及共享记忆主档，继承已确认的工作方式，再根据新证据更新。以下新增 10 月 13 日邮件与行动项记录；原 10 月 7 日确认的周报内容保留为历史基线。
 
 本次复盘的核心结论：周报需要同时做到项目事实准确、跨项目依赖清楚、管理层容易阅读，以及交付物真实可见。用户已确认的修改必须累计保留。稳定偏好可长期沿用，项目状态和每周重点必须带日期，不能把旧稿或旧计划当作新一周的事实。

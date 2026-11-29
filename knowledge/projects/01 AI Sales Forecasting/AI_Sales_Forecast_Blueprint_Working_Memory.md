@@ -1,5 +1,19 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-11-29｜What-if 的验证与门店、RMIP 专题准备
+
+- **What-if 优先级与数据条件。** 11/27 供应商纪要优先跟进金价、全国性促销、调价、重点系列与铺货。今后持续有数及历史样本是纳入条件。开关／翻新的额外情景待核导入效率和分期，会员情景拟后置。金价按月提供财务假设，Qty、ASP、RSV 分开验证。假设配置、试算、正式版审批及下发按现行三方书面口径核对，供应商提出的实现方式待三方决定。[11/27 What-if 纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-3c7373ec8b2881918ae45397be5ce8bd_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **门店与 RMIP。** 按 12/2 门店专题草稿准备历史不足的新店、翻新期间快闪及复业、经营模式变更导致新店码三类实例。请韩慧带拟议规则及计算例，Rita 拟提供近期案例。逐个说明 AI 基线、人工调整层级、Dummy Store／Adjustment Store 用途和去重对账。RMIP 专题拟讨论权重与限制，确认周、月分配结果的 RSV 和 Qty 分别回对正式批准目标。12/2、12/3 或 12/4 均为筹备建议，以会邀为准。[门店专题会邀稿](https://chatgpt.com/library?file_id=libfile_fde3_f-cdf253deb4608191afe8e2909bc56b92_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [RMIP 议题](https://chatgpt.com/library?file_id=libfile_fde3_f-36a844a604a8819198d1c84d72a57496_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **历史数字与验收口径。** SOW 示例的 72,000 和 54,000 均是考核值数量。72,000 来自 12 个预测起点乘 6,000 家示例门店，54,000 是示例中对应 75% 的达标值。使用实际门店数时以独立主数据为准。合同的全国 92%／门店 85% 与 11/24 已内部对齐的同店 RSV 评估各按其适用层级和时间窗引用。[10/8 SOW §4.2.7](https://chatgpt.com/library?file_id=libfile_fde3_f-1728935957108191b05a715d289c9df7_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [同店准确率书面回顾](https://chatgpt.com/library?file_id=libfile_fde3_f-47f05bba28f08191b3b1540e46322244_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+## 2026-11-26｜蓝图预审、准确率与跨系统签认
+
+- **时间与预审。** 1 月按批收敛需求，ICC、Vivian 和 Sampson 可先看蓝图初稿。Ivy 明确 2027-01-21 无法完成财务签核。春节后拟安排管理层详审，正式日期仍待落实。供应商准备能看懂具体操作的原型，记录 Ivy／Anita 的逐项反馈，由 ICC 复核差异并由供应商、Finance 和 ICC 对齐同一版。
+- **验收线索。** 11/24 Finance–ICC 内部评估取已含主要驱动、FP&A 调整前的同店 RSV，与同店同期间实际比对，覆盖当月及随后三个月。92% 是内部通过水平、95% 是 Finance 期望，历史 SOW 指标保留独立追溯。样本、评分、阈值适用层级、重复试跑容差待与意臣确认，量价分别复核。11/26 已决定先延后准确率专题。
+- **开发验证及集成。** 提早演示门店数据导入、驱动与版本控制等操作，并验证门店分配的 RSV 与销量分别在周、月加总至整体目标。SF002 以 12/3、12/8 对齐的输入输出、粒度、财历及版本交接为前置，待三方共认流程图与数据字典。PT 以货类为粒度，二期错峰时的过渡支持仍待确认。
+
+依据：[11月26日规则与排期纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-bcb25e9c61188191a15250a77d2d267f_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [准确率书面回顾](https://chatgpt.com/library?file_id=libfile_fde3_f-47f05bba28f08191b3b1540e46322244_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [三系统会后书面口径](https://chatgpt.com/library?file_id=libfile_fde3_f-1870096ec7908191b222a729a754d83a_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
 更新日期：2026-10-14（Asia/Shanghai）。蓝图清单与翻译部分保留2026-10-12状态；本次新增滚测现状学习记录。适用对象：Sampson，周大福 Finance System Manager；主要阅读者包括英文阅读的管理层。
 
 ## 用户确认的工作要求
