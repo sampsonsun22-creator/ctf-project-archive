@@ -1,5 +1,10 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-02｜晚间更新，供 Vivian 跟进
+
+- **一期 UAT。** 12/3 给 Ivy、Lydia 的会前材料按新分类统计，31 条中 29 条关闭，含 9 条系统修复及 20 条接受现状。报告列 0 项 Critical／Major 阻塞。余下 2 条已完成修改，Nana 核仓库周转中电商成本的排除，Vicky 核金价调整在 Elim 或 Group (Only) 的录入。CAPEX 已单独签收，整体签收仍待会议结论。二期另跟踪 P&L 商品 COGS 拆分需求。[12/3 UAT 签收会预读页](https://chatgpt.com/library?file_id=libfile_fde3_f-f5ae4817d974819190679b900a197121_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **AI SF 建模评审已举行。** 后续请意臣用相同样本比较单店预测与同渠道长尾门店分组后下拆、直接预测 RSV 与分开预测 ASP／Qty，并说明 F／R 替代在哪些条件下成立。数据湖已有表字典，血缘、手工输入及权限继续跟进。12/3 三方会需核清 PT 汇总接口及数据责任，模型表现与蓝图签认按后续证据更新。[12/2 建模评审逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-084a854cfe7c8191b2a2511a1764d01a_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
 ## 2026-12-02｜三系统会前对齐与 Vivian 跟进
 
 - **12/3 三方会。** 12/2 13:42 内部英文纪要已发，唯一附件为 Final_Verified 核对表。工作簿已纳入意臣 8 问、Novus 11 问、o9 5 问，共 24 问。中英核对表各列 33 个业务节点，双语术语表有 48 条。12/3 14:00–16:00 由 Vivian 说明系统边界，按节点对齐提供方、接收方和数据。16:00–18:00 由 ICC 与供应商确认粒度、主数据、字段及接口。下午已修订三页目标态图，外发、接口签认和行动关闭仍逐项用证据确认。[内部已发纪要及附件](https://chatgpt.com/library?file_id=libfile_fde3_f-5de7eae22b648191a185f65f1597723a_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [最新目标态图](https://chatgpt.com/library?file_id=libfile_fde3_f-b7cd332574508191a5bf812df943905b_15583dc88e508191963b6ed2390f4d47&account_id=personal)

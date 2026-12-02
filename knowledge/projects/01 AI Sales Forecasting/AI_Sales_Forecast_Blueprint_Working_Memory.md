@@ -1,5 +1,11 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-02｜15:08–16:05 建模技术评审
+
+- **基线与接口。** AI SF 根据历史实际、预测时已知的业务计划及驱动因素形成候选趋势线。Finance 选定财务规划使用的基线，集团／大区目标用于后续规划及差异对照。PT 倾向按渠道、货类和期间接收汇总，汇总在 AI 端还是 PT 端执行、主数据及版本如何交接，留到 12/3 核实。AP 是否参与门店分配及取哪个版本，按当日财务讨论继续跟进。[12/2 建模评审逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-084a854cfe7c8191b2a2511a1764d01a_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **两组回测。** 经营渠道分开评估。意臣需比较单店直接预测，与同渠道长尾门店聚类后再拆回真实门店两种做法，解释如何保留城市、商圈及价格带差异。建模用的“虚拟门店”聚合真实销售序列；前节 Dummy Store 专用于分配舍入对账。另按相同预测起点、留出样本及时间窗，对比直接预测 RSV 与分别预测 ASP、Qty 后相乘，按渠道和货类核误差、偏差及稳定性。模型数、阈值和生产准确率均待实测。[建模评审 18:13–29:16、42:32–54:51](https://chatgpt.com/library?file_id=libfile_fde3_f-084a854cfe7c8191b2a2511a1764d01a_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **货类替代与数据依赖。** 意臣需验证 F／R 在哪些市场、时段会出现替代，把金价直接影响与销售组合变化分开说明。数据湖表字典已收到，待补表级血缘、手工资料入口、o9 数据权限和预测时可稳定取得的未来驱动。技术评审已经举行，结果供后续方案和验证使用，WBS／蓝图签认另行留证。[建模评审 14:04–17:43、25:40–36:43、54:51–56:57](https://chatgpt.com/library?file_id=libfile_fde3_f-084a854cfe7c8191b2a2511a1764d01a_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
 ## 2026-12-02｜RMIP、Forecast Adjustment 与 Dummy Store
 
 - **业务流程。** SOW 约定在选定预测、财务调整、AP 及库存／执行约束基础上拆分上层目标，经市场或区域复核、调整及再分配，批准锁定后供下游。12/2 对齐 HQ Finance 录入已同 RGM 对齐的大区月目标，大区合计回对已批准 PT 总额。AI 按货类分到实体门店月目标，RGM 通过 Power BI 复核，HQ 核对及调整后按统一的财历／时间指数拆周。实体门店的业务目标仍以月为主，周层是拆分给下游使用。实际操作时间、权限和调整后动作留待设计。[10/8 SOW](https://chatgpt.com/library?file_id=libfile_fde3_f-1728935957108191b05a715d289c9df7_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [12/2 下午逐字稿 03:15–13:46、26:23–37:17](https://chatgpt.com/library?file_id=libfile_fde3_f-1dbdfdae11788191ba001c793bf15dda_15583dc88e508191963b6ed2390f4d47&account_id=personal)
