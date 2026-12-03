@@ -1,5 +1,12 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-03｜会前终版与 Vivian 跟进
+
+- **三方会材料已就绪。** 终版主持拆解手册、议程和单页目标态流程图已完成。会议按端到端节点核 AI SF、PT、DSC／o9 的提供方、接收方、粒度、口径、版本和接口。当前状态是会前准备完成，不写成三方已签认。[主持人拆解手册](https://chatgpt.com/library?file_id=libfile_fde3_f-147f2563b7648191a5de6b9c72a13f58_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [终版议程](https://chatgpt.com/library?file_id=libfile_fde3_f-ffedc767c5c081919f86e6b5d35d8eb3_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **现场优先拍板。** 重点确认 PT→o9 的 COGS 取库存成本还是 P&L COGS、PT→o9 传全额还是差额、AP 给 AI 的版本和接点、Collection RSV 的真实来源、ICS 原币期初库存接口，以及 Cost Centre→Funds Centre 映射放在哪一端。Gate 2 的 o9 买货审批与 PT 财务库存／DII 下轮约束要分开。
+- **口径提醒。** PT 不提供门店明细，门店目标看板应取 AI SF 或共享数据层；Market 是经营／财务市场，Channel 是直营、加盟寄售、加盟批发、电商等渠道；周与自然月通过共同财历映射，月度对账时 RSV／Qty 分别加总、ASP 重算。
+- **DSC 回测新证据。** 牌面价法与成本价法截图显示，期初成本价 524.55 亿元几乎等于财务 524.54 亿元；但期末成本价 524.46 亿元仍不能直接与财务 555.68 亿元比较，须把入库范围、拆货及其他调整5.63亿元、币种和货权拉齐。该截图支持继续做同口径回测，不代表已决定切换算法。[回测截图](https://chatgpt.com/library?file_id=libfile_fde3_f-0f32490517708191bf5b38d869f62fdd_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
 ## 2026-12-02｜晚间更新，供 Vivian 跟进
 
 - **一期 UAT。** 12/3 给 Ivy、Lydia 的会前材料按新分类统计，31 条中 29 条关闭，含 9 条系统修复及 20 条接受现状。报告列 0 项 Critical／Major 阻塞。余下 2 条已完成修改，Nana 核仓库周转中电商成本的排除，Vicky 核金价调整在 Elim 或 Group (Only) 的录入。CAPEX 已单独签收，整体签收仍待会议结论。二期另跟踪 P&L 商品 COGS 拆分需求。[12/3 UAT 签收会预读页](https://chatgpt.com/library?file_id=libfile_fde3_f-f5ae4817d974819190679b900a197121_15583dc88e508191963b6ed2390f4d47&account_id=personal)
