@@ -1,5 +1,13 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-03｜三方现场对齐后的 AI SF 接口口径
+
+- **同一门店范围向下游发布。** AI SF 用共享主数据及 Finance 上传的新开、关店、翻新计划形成当轮前瞻门店范围，向 DSC／o9 发布真实门店目标时带可识别状态；下游不另取不同日期的门店清单直接混用。预测使用的门店版本、冻结点和晚到变更仍须在版本专题落文。[粒度与接口研讨 03:39–20:40](https://chatgpt.com/library?file_id=libfile_fde3_f-fb39ebf0f6548191b4dcbf299975f41f_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **周、日、自然月三层守恒。** AI 与 DSC／o9 使用共同零售周；现场用周一至周日、包含4月1日的周作为 Week 1 进行核对，Sampson 仍需向 Anita 团队确认财务汇报口径。AI 的周预测可按日分配后汇总给 PT 的自然月；PT 月度调整回 AI 后，再由 AI 按周末、节假日等分配规则拆日并汇总成周给 DSC。三层 RSV／Qty 总额须一致；新增调整的日分配算法、异常日和舍入规则仍待设计及测试。[粒度研讨 40:07–59:50](https://chatgpt.com/library?file_id=libfile_fde3_f-fb39ebf0f6548191b4dcbf299975f41f_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **PT→DSC 周数据不由 PT 直接生成。** PT 仍按自然月工作，DSC／o9 要周。现场要求相关节点标 week，但究竟由6.3经 AI 转换还是使用10.1的门店周目标，留下一次 workshop 确认。AI 对外预测粒度继续为真实门店×周×货类，不到 SKU；滚动预测刷新采用完整 Horizon，会上例为未来78周全量。[流程讨论](https://chatgpt.com/library?file_id=libfile_fde3_f-c28fd3c463508191b9741c2e3e9f00f9_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [接口研讨 01:17:54–01:41:30](https://chatgpt.com/library?file_id=libfile_fde3_f-fb39ebf0f6548191b4dcbf299975f41f_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **AP 仍是待验证输入。** o9 说明 AP 最终输出到真实门店×中模；意臣未当场确认算法可直接采用该粒度。o9 提供历史样例，意臣评估映射、数据量和使用位置。步骤3／8.1、软参考／硬约束、当期／上一版均未拍板，不能因总体流程方向对齐而标为已签认。[接口研讨 01:34:00–01:57:22](https://chatgpt.com/library?file_id=libfile_fde3_f-fb39ebf0f6548191b4dcbf299975f41f_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **数据接入与下一轮。** 意臣对数据湖新增字段需提交表、字段、粒度及用途，ICC／HIP 组织存储或接口，意臣开发租户内 pipeline。连接方式、部署地域和 o9 租户另开技术会；12月8日业务会集中版本命名、release、运行 lead time 和本次开放项。[接口研讨 37:08–40:48、01:59:35–02:03:42](https://chatgpt.com/library?file_id=libfile_fde3_f-fb39ebf0f6548191b4dcbf299975f41f_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
 ## 2026-12-03｜三方会终版会前边界
 
 - **材料状态。** 终版主持手册、议程和目标态流程图已完成，用于 12/3 逐节点核对三系统 I/O、粒度、口径、版本与接口。当前只记录会前已收敛口径和待拍板项，不把主持稿中的建议写成现场已批准结论。[主持人拆解手册](https://chatgpt.com/library?file_id=libfile_fde3_f-147f2563b7648191a5de6b9c72a13f58_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [终版流程图](https://chatgpt.com/library?file_id=libfile_fde3_f-7bb0ea9d21008191aa3d41625d0f1a98_15583dc88e508191963b6ed2390f4d47&account_id=personal)

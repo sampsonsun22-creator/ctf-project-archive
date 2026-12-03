@@ -1,5 +1,11 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-03｜会后状态与 Vivian 跟进
+
+- **Planning Tool 一期尚未正式签收。** 12月3日 UAT 评审中，Nana 指出中国区中央仓周转公式在排除电商后还需排除独立模块的钟表 COGS。Dennis 已作公式修正，Nana 需用实际数据再核。Ivy 明确复测确认前不能向 Novus sign off，并请 Vivian 另排约15分钟正式签收会。因此会前的29／31关闭、0项 Critical／Major 阻塞不等于 UAT 已签收。[UAT 评审转写 43:59–01:00:38](https://chatgpt.com/library?file_id=libfile_fde3_f-d97871dd78088191bf9b201461c58828_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **三系统总体流程方向已对齐，接口细节继续开放。** 下午两段会议完成逐节点供收方及粒度检查。AI SF 用同一前瞻门店范围和状态向 DSC／o9 发布真实门店周目标；AI／o9 共享零售周，AI 负责周↔日↔PT 自然月的总量守恒转换。实际数可增量、滚动预测按完整 Horizon 全量刷新；PT 的 DII／WOC 调整供下一预测周期，不回改当前轮。[流程讨论](https://chatgpt.com/library?file_id=libfile_fde3_f-c28fd3c463508191b9741c2e3e9f00f9_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [粒度与接口研讨](https://chatgpt.com/library?file_id=libfile_fde3_f-fb39ebf0f6548191b4dcbf299975f41f_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **本周立即跟进。** Sampson 更新流程图、核对表和 glossary，向 Anita 团队核 Week 1；o9 给意臣一版门店×中模 AP 历史样例，意臣评估是否可用及接点；Vivian／Vicky／财务与 ICC 继续 Cost Centre→Funds Centre 映射；新洪另组技术会处理连接、部署和租户。12月8日接续版本命名、release、各系统 lead time 及本次未决项。PT→DSC 的周数据来源、AP 当期／上版及软／硬约束均不得先写成定案。
+
 ## 2026-12-03｜会前终版与 Vivian 跟进
 
 - **三方会材料已就绪。** 终版主持拆解手册、议程和单页目标态流程图已完成。会议按端到端节点核 AI SF、PT、DSC／o9 的提供方、接收方、粒度、口径、版本和接口。当前状态是会前准备完成，不写成三方已签认。[主持人拆解手册](https://chatgpt.com/library?file_id=libfile_fde3_f-147f2563b7648191a5de6b9c72a13f58_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [终版议程](https://chatgpt.com/library?file_id=libfile_fde3_f-ffedc767c5c081919f86e6b5d35d8eb3_15583dc88e508191963b6ed2390f4d47&account_id=personal)
