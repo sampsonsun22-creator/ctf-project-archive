@@ -1,5 +1,10 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-03｜下次会议前要落实的两项跟进
+
+- **Sampson 向 Ivy 回报 FP&A 的接受情况。** 在下次会议前向 FP&A 核实是否接受当前一期 UAT 结果和设计，并说明签收后进一步修改设计将按收费变更申请处理。把 FP&A 答复及 Nana 对中国区中央仓周转的复测结果带到 Vivian 安排的签收短会；正式签收仍待记录。[Ivy 12:09 的书面要求](https://chatgpt.com/library?file_id=libfile_fde3_f-644bce8046d081919d4d50e92132f013_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **三方会后核对表传阅前需同步中英文状态。** 工作簿有 34 个业务节点。中文表第一场流程确认已勾选 32 项，9.2 月拆周及 Budget 成本中心／资金中心映射待确认；英文栏仍有 34 项待确认。最终确认栏两种语言均有 32 项待确认、2 项内部步骤不适用。对 Vivian 汇报可引用上述进度，接口及版本签认以最终记录为准。[12/3 会后双语工作簿](https://chatgpt.com/library?file_id=libfile_fde3_f-e2c5ad0473e081918c33db10934939b2_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
 ## 2026-12-03｜会后状态与 Vivian 跟进
 
 - **Planning Tool 一期尚未正式签收。** 12月3日 UAT 评审中，Nana 指出中国区中央仓周转公式在排除电商后还需排除独立模块的钟表 COGS。Dennis 已作公式修正，Nana 需用实际数据再核。Ivy 明确复测确认前不能向 Novus sign off，并请 Vivian 另排约15分钟正式签收会。因此会前的29／31关闭、0项 Critical／Major 阻塞不等于 UAT 已签收。[UAT 评审转写 43:59–01:00:38](https://chatgpt.com/library?file_id=libfile_fde3_f-d97871dd78088191bf9b201461c58828_15583dc88e508191963b6ed2390f4d47&account_id=personal)
