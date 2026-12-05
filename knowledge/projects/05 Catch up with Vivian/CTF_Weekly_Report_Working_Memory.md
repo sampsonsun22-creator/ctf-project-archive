@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-05｜Vivian 对 12月8日会前准备的新增要求
+
+| Vivian 的要求 | Sampson 的待办与汇报边界 |
+| --- | --- |
+| 三系统统一版本控制 | 沿用 Ivy 先前分享、与 SBUX 实务相近的方向，但把 Planning Tool 与 DSC 的数据进出步骤一并纳入，目标为三系统统一命名或一致识别，避免混淆和重复。12 月 8 日现场确认最终规则；SBUX 只作参考，不写成 CTF 已定方案。 |
+| 业务复核时间与 Actuals 到位点 | 向 Anita／Rita 确认其团队各复核节点所需时长，以及最新月份 RSV Actuals 通常在 D1 还是 D2 可用；未获回复前不把候选值写入承诺时间线。 |
+| Rolling Forecast 的最迟边界 | 向 Aaron 确认 Topline 和最终 P&L、Inventory、B/S、Cash Flow 最迟需何日完成，并与 Karen 完成复核，用于反推端到端 Lead Time。 |
+| 关键人参会 | 确认 Ivy、Anita 是否参加 12 月 8 日讨论；当前只见 Vivian 的询问，未见接受会邀或出席确认。 |
+| 12月3日纪要用词 | 将 `Next Steps` 改为 `Outstanding Items from Dec 3 Meeting`，避免把全部遗留项误解为只在 12 月 8 日讨论。用词调整不改变事项含义、负责人或完成状态。 |
+
+依据为 Vivian 12 月 5 日 10:08 邮件及同日上午纪要评论。[会前数据点](https://chatgpt.com/library?file_id=libfile_fde3_f-cb11247ff25c8191a3bff2ef0b714382_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [纪要用词意见](https://chatgpt.com/library?file_id=libfile_fde3_f-9ca466cbf20c8191a0837208cc99f680_15583dc88e508191963b6ed2390f4d47&account_id=personal)。本轮没有对方答复或邮件发送回执，不将拟询问内容记为已完成。
+
 ## 2026-12-04｜一期 UAT 已获 FP&A 会上签署，三方与 Dry Run 后续
 
 | 向 Vivian 汇报的事项 | 实际进展及下一步 |

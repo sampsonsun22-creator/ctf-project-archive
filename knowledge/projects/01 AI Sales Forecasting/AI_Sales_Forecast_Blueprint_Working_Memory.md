@@ -1,5 +1,13 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-05｜12月8日版本与 Lead Time 会前业务输入
+
+- **版本控制要覆盖完整跨系统链路。** Vivian 要求沿用 Ivy 先前分享、与 SBUX 实务相近的版本控制方向，同时把数据进出 Planning Tool 与 DSC 的步骤纳入，形成三个系统统一的版本命名或一致识别规则，避免混淆与重复。SBUX 保持参考案例；CTF 的命名字段、审批、锁版、发布、重跑和接收端去重仍须 12 月 8 日三方确认。[Vivian 12月5日邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-cb11247ff25c8191a3bff2ef0b714382_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **用业务边界反推 Lead Time。** 向 Anita／Rita 确认其团队在相关复核节点所需时长，以及最新月份 RSV Actuals 通常在 D1 还是 D2 到位；向 Aaron 确认 Rolling Forecast 中 Topline 与最终 P&L／Inventory／B/S／Cash Flow 最迟需何日完成并与 Karen 复核。以上均是待取得输入，不把 D1、D2 或现有候选耗时写成承诺。
+- **参会及遗留项表述。** 确认 Ivy、Anita 是否参加 12 月 8 日讨论。12 月 3 日纪要中的 `Next Steps` 改称 `Outstanding Items from Dec 3 Meeting`，以区分遗留事项与 12 月 8 日议题；用词修订不改变事项内容或完成状态。[Vivian 纪要意见](https://chatgpt.com/library?file_id=libfile_fde3_f-9ca466cbf20c8191a0837208cc99f680_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+Sampson 需在周一上午前取得上述业务输入并带入会议准备；本轮未见 Anita、Rita、Aaron、Ivy 的答复或参会回执。
+
 ## 2026-12-04｜蓝图送审、门店分配及 o9 交接
 
 **蓝图评审按两个节点准备。** 意臣已把周会对齐的 WBS 发给 CTF 回邮确认。2027 年 1 月 5 日为需求收敛节点，1 月 7 日前仍有建模假设验证；1 月 11 日交第一版蓝图和原型，2 月 19 日确认蓝图、2 月 26 日确认设计。1 月初的预算高峰会占用 FP&A 时间，需与 Ivy 明确可分批预审的内容及留给业务反馈的窗口。首批生产部署调整至 9 月 17 日；11 月 19 日稳定确认与 12 月 8 日终验是计划日期。试运行验收、准确率证据和陪跑起算应单列，正式基线以双方确认为准。依据为 12 月最新 WBS、意臣计划确认邮件及 12 月 4 日 WBS 复核。
