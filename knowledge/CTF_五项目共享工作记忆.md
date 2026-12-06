@@ -1,6 +1,17 @@
 # CTF 五项目共享工作记忆
 
-版本：v136 · 2026-12-06。吸收 Planning Tool Phase 2 需求台账 v37：新增 P2-023，并补正 P2-008／009／017／021；保留候选、待评估及非交付承诺边界。
+版本：v137 · 2026-12-06。补核 12 月 3 日三方对齐原表，细化 Planning Tool Phase 2 的 Actual 来源／粒度与 Cost Centre→Funds Centre 映射边界；保留实施落点和维护责任未定状态。
+
+## 12月6日晚间｜Planning Tool Phase 2 台账 v38 增量
+
+[Planning Tool Phase 2 用户需求清单 v38](https://chatgpt.com/library?file_id=libfile_fde3_f-c27ac73f4a688191b67b11725f1c9cd5_15583dc88e508191963b6ed2390f4d47&account_id=personal) 在 v37 的 23 项基础上新增 0 项、实质更新 2 项；23 项仍全部未关闭，0 项高优先级未关闭。本轮同时定点核对 [12 月 3 日三方对齐终版](https://chatgpt.com/library?file_id=libfile_fde3_f-ff5dc2e230b08191aaa331a4250b13c0_15583dc88e508191963b6ed2390f4d47&account_id=personal) 中文页签第 9、39、41 行。以下为需求细化，不表示接口、范围、负责人或交付日期已经批准。
+
+- **P2-004｜Actual 系统取数与数据映射。** PT 的财务实际收入（REV）来源明确为 Lucanet，接收粒度为组织架构 Level×货类×月，不到门店；o9 另从 ICS 取得中国门店×中模的历史 REV 参考，不能把 ICS 自动写成 PT 来源。Lucanet 的实际 SG&A、其他收支与税项按 PT 最细 Cost Centre／费用科目×月导入；Lucanet 与 PT 的科目名称、大小写或口径映射放在 PT 外部维护。财务与 ICC 仍须核对 SG&A 明细粒度、命名映射表、组织 Level 差异及 Lucanet／ICS 口径，并在 Phase 2 设计前确认映射落点。
+- **P2-009｜Cost Centre→Funds Centre 映射。** SAP S/4 的预算控制只接受 Funds Centre；PT Phase 2 底层按 Cost Centre 编制费用预算。映射同时存在 1:1、多对一，以及香港／大区、ICT、国际部公共池按 Budget Owner 拆分。Issac 确认 Adaptive 支持多对一技术映射，但应由 PT、外部 ETL 还是 SAP 承载，以及维护责任、公共池拆分基准和核平规则仍待确认。Vivian、Vicky Chui、Sean Wong、Issac Lau、Lydia 与 ICC 负责盘点完整映射清单；联系人不等同实施负责人。
+
+原表的英文页签、Glossary 及未列行未做全量逐项复核；v37 延续的 UAT 后段、12 月 4 日 AI 模型会议其余部分、其他截图、流程 PPT 和 12 月 8 日工作簿仍在待处理队列。未读部分不据此推断无新增，也不计为已备份。
+
+前版记录：版本：v136 · 2026-12-06。吸收 Planning Tool Phase 2 需求台账 v37：新增 P2-023，并补正 P2-008／009／017／021；保留候选、待评估及非交付承诺边界。
 
 ## 12月6日｜Planning Tool Phase 2 需求台账 v37 增量
 

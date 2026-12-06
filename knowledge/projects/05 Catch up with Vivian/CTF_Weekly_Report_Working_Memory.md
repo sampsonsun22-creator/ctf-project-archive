@@ -1,5 +1,14 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-06 晚间｜Planning Tool Phase 2 Actual 与 Funds Centre 映射补核
+
+- **v38 没有新增编号，实质更新 P2-004／009。** 当前仍为 23 项、全部未关闭、0 项高优先级未关闭。对 Vivian 汇报时可写“新增 0、更新 2”，但不能写成二期范围、接口或交付已经批准。
+- **Actual 来源和粒度。** PT 从 Lucanet 接收财务实际 REV，粒度为组织架构 Level×货类×月，不到门店；o9 从 ICS 取中国门店×中模历史 REV，仅供自身参考。实际 SG&A、其他收支和税项按 PT 最细 Cost Centre／费用科目×月导入，命名与口径映射放在 PT 外部。财务与 ICC 要在二期设计前确认明细、Level 差异、映射表及承载位置。
+- **SAP S/4 预算控制边界。** S/4 只接收 Funds Centre，PT 二期按 Cost Centre 编预算；映射包含 1:1、多对一，以及香港／大区、ICT、国际部公共池按 Budget Owner 拆分。Adaptive 支持多对一不等于落点已定；Vivian、Vicky Chui、Sean Wong、Issac Lau、Lydia 与 ICC 先盘点全量清单，再确认 PT、外部 ETL 或 SAP 承载及维护责任。
+- **待办边界。** 英文页签、Glossary 和未列行未做全量逐项复核；旧的 UAT 后段、AI 模型会议其余部分、截图、流程 PPT 与 12 月 8 日工作簿继续列待处理，未读部分不视为无新增。
+
+依据：[Planning Tool Phase 2 用户需求清单 v38](https://chatgpt.com/library?file_id=libfile_fde3_f-c27ac73f4a688191b67b11725f1c9cd5_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[12 月 3 日三方对齐终版](https://chatgpt.com/library?file_id=libfile_fde3_f-ff5dc2e230b08191aaa331a4250b13c0_15583dc88e508191963b6ed2390f4d47&account_id=personal)中文页签第 9、39、41 行。
+
 ## 2026-12-06｜Planning Tool Phase 2 台账的新增及修订
 
 - **台账现为 23 项，仍是候选／待评估清单。** v37 新增 P2-023“P&L 与库存 COGS 桥接及对账”，把 12 月 3 日 UAT 中 Ivy 提出的 P&L COGS 至 Product COGS 调整桥、内地／香港统一口径和联动要求纳入二期。需继续确认调整项、来源、期间、货类及与 Actual、o9 接口、情景重算的依赖；登记不代表范围或开发已批准。
