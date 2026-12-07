@@ -1,5 +1,14 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-07｜RMIP 书面澄清、W5 进展与跨系统时点
+
+- **AP 不是预测 Qty 的硬上限。** Ivy 09:25 书面确认，AP 用于说明门店未来可经营的款式范围和组货变化；具体如何进入预测及门店分配要用数据验证。意臣须分别检验 Signature Collection 新产／增产分货量与增量销售的关系，以及金价短期大幅涨跌时 F 类销售 Qty 与 AP 的关系。两项均未形成规则、阈值或完成日期。[RMIP 英文纪要及 Ivy 回覆](https://chatgpt.com/library?file_id=libfile_fde3_f-0b729c746ab08191a8d9fb529978082d_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [中文纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-0e8d74da13a88191b2aed0fbe3b2b862_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **RMIP 与周月转换继续进入蓝图验证。** 每大区 Dummy Store 只在 AI 内承接整数 Qty 舍入差并于同一自然月核回零，不下发 DSC；RGM 回传门店月 RSV 后由 AI 重算 Qty／ASP。日权重须验证周拆日、自然月汇总及跨月周的星期／节假日影响。实际 AP 字段、Store×CM 映射、快照、回传模板及 F 类差额处理仍待设计。[12月4日带时间戳逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-55a5760351088191be157381a5f9afd7_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **W5 交付与风险。** 意臣周报把门店／Dummy Store／调整、RMIP 调研及数据需求初版列为已完成活动；蓝图结构和内部分工截至 12 月 4 日为 10%，计划 12 月 11 日完成。o9 UAT 环境／数据视图报 50% 且 At Risk，WBS 评审定稿报 50% 且 At Risk；完整数据、跨租户共享、跳板机样本及 Finance／ICC 回覆仍是依赖。供应商百分比只代表周报截点，不替代蓝图签认、环境验证或数据就绪证明。[意臣 W5 周报](https://chatgpt.com/library?file_id=libfile_fde3_f-015bea7b22c48191a074dd596c2d5195_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **Aaron 已补四个滚测实例。** 重大滚测 6+6F 的 Topline 为 9 月 7 日中午、Karen 9 月 8 日审阅，最终管理层评审为 9 月 29 日；9+3F 为 12 月 7 日中午提交、8 日与 Ivy 复核、9 日 Karen 审阅，最终管理层评审为 12 月 18 日。常规 4+8F、7+5F 没有单列同类 Topline 截点，完整预测分别在 8 月 12 日、11 月 11 日提交，Karen 审阅窗口为 8 月 14–18 日、11 月 13–17 日。日期可用于 12 月 8 日倒排，但各系统运行、人工复核、交接等待和可并行步骤仍须分开确认。[Aaron 回复及原会邀](https://chatgpt.com/library?file_id=libfile_fde3_f-b20555552e588191a5974e2d640aa9bb_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [FY27 Finance Calendar v29](https://chatgpt.com/library?file_id=libfile_fde3_f-de2bd1ad5a748191a038f15f1b82ad30_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+12 月 8 日三方会继续以版本命名／批准／发布、逐节点耗时、整合时间线和 AI SF 早于 PT 二期上线时的过渡方案为产出。SBUX 仅作版本控制参考，不写成 CTF 已定方案。
+
 ## 2026-12-05｜12月8日版本与 Lead Time 会前业务输入
 
 - **版本控制要覆盖完整跨系统链路。** Vivian 要求沿用 Ivy 先前分享、与 SBUX 实务相近的版本控制方向，同时把数据进出 Planning Tool 与 DSC 的步骤纳入，形成三个系统统一的版本命名或一致识别规则，避免混淆与重复。SBUX 保持参考案例；CTF 的命名字段、审批、锁版、发布、重跑和接收端去重仍须 12 月 8 日三方确认。[Vivian 12月5日邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-cb11247ff25c8191a3bff2ef0b714382_15583dc88e508191963b6ed2390f4d47&account_id=personal)

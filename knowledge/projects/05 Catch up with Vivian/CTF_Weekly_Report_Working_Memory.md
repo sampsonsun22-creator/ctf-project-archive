@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-07｜周一更新：业务时点已补、AI SF W5 风险与三方会前待办
+
+| 向 Vivian 汇报的事项 | 已核进展与下一步 |
+| --- | --- |
+| **Rolling Forecast 时点** | Aaron 已回复四个实例。重大 6+6F：9 月 7 日中午交 Topline、8 日 Karen 审阅、29 日 Sonia／Kent 最终评审；重大 9+3F：12 月 7 日中午交 Topline、8 日与 Ivy 复核、9 日 Karen 审阅、18 日 Sonia／Kent 最终评审。常规 4+8F、7+5F 没有单列同类 Topline 截点，完整预测分别于 8 月 12 日、11 月 11 日提交，Karen 审阅窗口分别为 8 月 14–18 日、11 月 13–17 日。通用计日规则及系统／人工耗时仍待三方确认。[Aaron 回复及原会邀](https://chatgpt.com/library?file_id=libfile_fde3_f-b20555552e588191a5974e2d640aa9bb_15583dc88e508191963b6ed2390f4d47&account_id=personal) |
+| **12 月 8 日三方会** | 14:00–16:00 核版本命名、批准人、锁版／重跑与发布去向；16:00–18:00 用真实财务日期逐节点倒排输入、运行、复核和交接，区分可并行步骤，并讨论 AI SF 先于 PT 二期上线时的过渡。Aaron 的输入已取得；Anita／Rita 的 RSV Actuals D1／D2 到位点和业务复核时长仍待确认。 |
+| **AI SF W5** | 意臣把门店／Dummy Store／调整、RMIP 调研及数据需求初版列为完成活动；蓝图结构／内部分工至 12 月 4 日为 10%，计划 12 月 11 日完成。o9 UAT 环境及数据视图 50% At Risk，WBS 评审定稿 50% At Risk。完整数据、跨租户共享、跳板机样本及 Finance／ICC 回覆继续列依赖；供应商百分比不等于蓝图签认或环境就绪。[意臣 W5 周报](https://chatgpt.com/library?file_id=libfile_fde3_f-015bea7b22c48191a074dd596c2d5195_15583dc88e508191963b6ed2390f4d47&account_id=personal) |
+| **RMIP／AP** | Ivy 书面确认 AP 不作为预测 Qty 的硬上限。意臣需验证 Signature Collection 新产／增产分货量与增量销售、以及金价快速大幅涨跌时 F 类销售 Qty 与 AP 的关系。两项均未形成规则或结论；AP 字段、Store×CM 映射、快照、RGM 回传、日权重及周月转换继续进入蓝图验证。[RMIP 书面跟进](https://chatgpt.com/library?file_id=libfile_fde3_f-0b729c746ab08191a8d9fb529978082d_15583dc88e508191963b6ed2390f4d47&account_id=personal) |
+| **Planning Tool Dry Run** | 12 月 21 日下午、22 日上午、29 日下午为 Novus 线上支持时段；用户按分工实操、在 Teams 群报版本和完成状态，并记录问题、截图与耗时。保留 V1A 基线、V1B 盲改、V1C 还原，实测差异发现、合并、锁版及报表效率。演练结果、性能、SSO 和关键问题决定是否上线，仍以 2027 年 1 月 4 日前的 FP&A 判断为准。 |
+
+对 Vivian 的本周口径：把“向 Aaron 询问”改为“已取得实例时点”，不要把实例日期直接换算成系统承诺；12 月 8 日现场结论和会后书面回执仍是版本规则、端到端 Lead Time 与过渡方案的完成证据。
+
 ## 2026-12-06 晚间｜Planning Tool Phase 2 Actual 与 Funds Centre 映射补核
 
 - **v38 没有新增编号，实质更新 P2-004／009。** 当前仍为 23 项、全部未关闭、0 项高优先级未关闭。对 Vivian 汇报时可写“新增 0、更新 2”，但不能写成二期范围、接口或交付已经批准。
