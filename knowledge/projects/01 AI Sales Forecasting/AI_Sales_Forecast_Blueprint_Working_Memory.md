@@ -1,5 +1,13 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-09 晚间｜集成就绪前的 Actuals 上传支持需纳入蓝图
+
+**新增过渡需求。** Sampson 拟在蓝图阶段向意臣提出：正式系统集成就绪前，由项目实施方支持 FP&A 完成 AI SF 所需 Actuals 上传。此项仅是待提出／待确认的过渡支持，不代表意臣已接受，也不替代数据湖、API 或 OSS 的目标态集成。[聊天截图](https://chatgpt.com/library?file_id=libfile_fde3_f-7a9c62ac039881919cd1698c8e02b220_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+**服务边界。** Vivian 初步判断相关 Actualization 可能不属于 Hypercare 或维护合同范围。截图没有显示前文对应的具体系统、数据集、上传频率或合同条款，因此蓝图／项目治理需进一步确认：支持对象、Actuals 粒度与来源、准备及上传责任、校验和失败重传、支持期限、工时／费用，以及它与 Hypercare、维护及正式接口交付的边界。
+
+**与现有过渡安排分开。** 12 月 8 日三方会记录的是 PT 二期未就绪时，FP&A 通过 AI SF 界面上传线下预测调整并回填批准总盘；本次新增的是集成就绪前的 Actuals 上传支持。两者都应在 UAT／蓝图中验证，但不得合并成同一接口或据此认定长期人工上传已获批准。
+
 ## 2026-12-09｜三系统技术链路与 o9 单租户风险
 
 **九条技术链路已形成工作方案。** 12 月 7 日技术会把数据湖、AI SF／DSC o9、Planning Tool 与 Power BI 之间的传输拆成九条链路。数据湖由 HIP／下游通过 JDBC、API 或 OSS 主动拉取，外部系统不能直接写湖表；大批量、时效要求较低的数据优先评估文件，小批量且时效要求高的数据优先评估 API。AI SF 向 PT 传选定 Trendline 的初步方案为 o9 调用 PT API；PT 回 AI 的调整后 Topline 拟写入 o9 OSS。业务口径仍按 12 月 8 日会议执行：回传批准 Delta 与所用基线标识，不把全额重复叠加。实际 RSV 来源、PT 文件自动触发、路径、粒度、频率和端到端时限均待技术验证。[12 月 7 日技术纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-562db0e117408191839ebffb8e2ee854_15583dc88e508191963b6ed2390f4d47&account_id=personal)
