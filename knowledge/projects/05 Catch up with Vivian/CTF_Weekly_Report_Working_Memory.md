@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-10 下午｜Vivian 年假交接与字段命名复核
+
+| 向 Vivian 同步的事项 | 已核实的进展与下一步 |
+| --- | --- |
+| 12 月 15–16 日交接 | Sampson 于 15 日下班前向 Dennis 核实生产部署和系统可操作状态，无论是否就绪都告知 Vivian；有风险提前告知 Ivy。16 日 15:00–16:00 由 Sampson 主持 Planning Tool 周会。就绪时请 ICC 同事参加并对齐 SSO、权限和试用；未就绪时请 Dennis、Andy 说明恢复时间及对培训和演练的影响。 |
+| 12 月 18 日培训 | 14:00–15:30 全员主场，之后依次安排 P&L、Inventory、CAPEX 分场。Vivian 拟把许可名单交 Dennis 配权；20 个许可拟分 18 个、留 2 个，最终以名单为准。A&P 和 Professional Fee 拟改由各市场直接上传，集团仍负责合并；CAPEX 实际上传人待确认。 |
+| Dry Run | 沿用 21、22、29 日主要安排，并拟在 23 日 10:30–11:30 查各市场进度。只有 Topline 和市场 P&L 至 NOP 稳定后，才安排 NOP→NP 和 CFO Scorecard；Jay 29 日返岗后收尾 BS／CF。新增 23 日内部安排不代表 Novus 已确认新增支持时段。 |
+| 三方行动项 | Lead time 模板和业务时间待确认；可估事项写 PIC 和目标时间，具体日期未定时至少核预计月份。设计签署和 UAT 前继续澄清版本交接、接口触发、粒度、财历转换及过渡期手工备选。 |
+| DSC／o9 字段命名 | 429 行工作簿由各模块用户先核中文业务含义和建议英文，`COC／CoC` 等不明字段先请 o9 澄清。Planning Tool 用语只是参考，本会未决定全部字段必须与其一致。Rita、沈娜、黄元凤等拟在 10 日下班前按模块反馈；Vivian 与 Sampson 拟于 11 日上午汇总复核，最终确认和系统采纳仍待回执。 |
+
+依据为[Vivian 年假交接逐字记录](https://chatgpt.com/library?file_id=libfile_fde3_f-c4ab0284f7508191a6c4c72547c9ea0c_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[字段命名讨论逐字记录](https://chatgpt.com/library?file_id=libfile_fde3_f-d6865d58a3688191a55ed894deefd494_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[429 行复核表](https://chatgpt.com/library?file_id=libfile_fde3_f-bfb0cd9f982c8191b68ff1d15a1a33b3_15583dc88e508191963b6ed2390f4d47&account_id=personal)。日期按会议中的“下周”换算为香港／北京时间；自动转写人名和拟议日期仍以会邀及书面回执为准。
+
 ## 2026-12-10｜滚测分工与 DSC 运营周会新增跟进
 
 | 向 Vivian 同步的事项 | 已核实的进展与下一步 |
