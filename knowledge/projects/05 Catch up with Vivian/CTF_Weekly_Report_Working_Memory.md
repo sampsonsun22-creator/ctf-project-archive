@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-10｜滚测分工与 DSC 运营周会新增跟进
+
+| 向 Vivian 同步的事项 | 已核实的进展与下一步 |
+| --- | --- |
+| AI SF 滚测时序 | FP&A 通常在前一月月底启动滚测，AI Trendline 需提前运行，月初 Actuals 到位后对既有 Trendline 做 Actualization；常规处理不是默认重跑整版。Topline 暂以每月 9 日供 OTB 使用为参考，端到端时间表待 Anita 与 Win 团队对齐后再锁定。 |
+| 业务分工与排程 | Win 团队拟牵头销售预测方向和业务举措，FP&A 继续编制 P&L。是否以 AI Trendline 为起点、业务输入和复核时间尚未确定。Forecast Calendar 需支持可调整的自动排程及授权手动触发；供应商技术耗时不包含业务沟通和审批。 |
+| DSC 港澳海外测试 | 港澳 MFP 已完成测试；OTB 逻辑暂未发现重大问题，但期初库存尚未入数，目标 12 月 14–15 日复核并争取 15 日关闭。正式签收、销售输入覆盖范围、币种表头 ADO 和业务复核回执继续跟进。 |
+| 自然月末库存 | Finance 仍需 DSC 同时回传 OTB 与预计自然月末库存。o9 口头表示可做自然月末方案，但算法、适用范围、触发时点、精度及样例尚未提交；月度目标库存的拆分不能替代预计 EOH。 |
+| 原料 OTB | FY27 当前试运行不含原料 OTB。滚动方案依赖 AP／DP 能力及发单审核流程；1 月推进、三模块联动压力测试和性能验证均属计划或待评审事项，不写成已批准上线日。 |
+
+依据为[12 月 10 日滚测会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-22cbaa6754048191a4c5027ffb9f1a1f_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[会后邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-37b8f2258fec8191bc9ce1a744c214c0_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[DSC MFP／OTB 周会纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-937ca2dcd3388191a6f97b8d31d3347b_15583dc88e508191963b6ed2390f4d47&account_id=personal)。同期录音未逐句独立校听。
+
 ## 2026-12-09 晚间｜AI SF Actuals 上传过渡支持待确认
 
 | 向 Vivian 同步的事项 | 已核实的进展与下一步 |

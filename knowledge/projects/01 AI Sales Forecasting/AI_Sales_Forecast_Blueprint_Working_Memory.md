@@ -1,5 +1,15 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-10｜月底预跑与月初 Actualization 的蓝图要求
+
+**滚测时序进一步明确。** FP&A 通常在滚测前一个月月底开始编制，Anita 团队需要在月初与业务负责人先行复核，再进入 Karen 审阅。AI Trendline 因此不能固定等到月初实际数全部齐备后才首次运行；工作方向是在前一月月底先跑 Trendline，为月初业务对齐留出时间。Topline 暂以每月 9 日供 OTB 使用为参考节点，完整业务流程仍待 Anita 与 Win 团队对齐后再锁定。[12 月 10 日会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-22cbaa6754048191a4c5027ffb9f1a1f_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+**Actualization 不等于例行重跑整版。** 月初上月实际销售齐备后，应以 Actuals 替换此前尚未结算日期的预测并保留后续预测。会议纠正了“再跑第二版 Trendline”的初步理解：常规动作是对既有 Trendline 做 Actualization，不是每月默认重新生成完整基线。蓝图需明确实际数截点、覆盖期间、同一／新版本处理、预测保留、审计追溯及与 Planning Tool 接收金额的一致性；版本命名和供应商实现方式仍待意臣确认。
+
+**排程与职责。** 每轮 Forecast Calendar 需要可调整，并同时支持自动定时执行与授权用户手动触发。Win 团队拟牵头销售预测方向和业务举措，FP&A 继续编制 P&L；是否以 AI Trendline 为起点、业务复核责任及输入时间尚未定案。三家供应商给出的技术处理时间不含业务沟通、审批或管理层复核，不能直接当作端到端 Lead Time。
+
+**与临时上传支持分开。** 本节是常规滚测的模型 Actualization 需求；12 月 9 日所记“正式集成就绪前由实施方协助 FP&A 上传 Actuals”仍是服务范围待确认的临时支持安排。两者不得合并成供应商已承诺的长期人工流程。
+
 ## 2026-12-09 晚间｜集成就绪前的 Actuals 上传支持需纳入蓝图
 
 **新增过渡需求。** Sampson 拟在蓝图阶段向意臣提出：正式系统集成就绪前，由项目实施方支持 FP&A 完成 AI SF 所需 Actuals 上传。此项仅是待提出／待确认的过渡支持，不代表意臣已接受，也不替代数据湖、API 或 OSS 的目标态集成。[聊天截图](https://chatgpt.com/library?file_id=libfile_fde3_f-7a9c62ac039881919cd1698c8e02b220_15583dc88e508191963b6ed2390f4d47&account_id=personal)
