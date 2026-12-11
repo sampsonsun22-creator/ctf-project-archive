@@ -2,6 +2,8 @@
 
 从[五项目共享工作记忆](knowledge/CTF_五项目共享工作记忆.md)了解周大福财务系统项目的背景、决策和跨系统依赖，再按下表进入对应项目。共享记忆覆盖五个编号项目。SBUX 的资料单独归档，用于参考相关方法。
 
+回看历史决定时，可查阅[2026 年 12 月 9 日跨项目记忆快照](knowledge/projects/04%20Project%20Connections/ctf_all_projects_master_memory_2026_12_09.md)。[记忆版本清单](sync/knowledge-versions.json)列出各份文件的当前版本和仓库路径。
+
 | 项目 | 阅读范围 | 建议入口 |
 | --- | --- | --- |
 | 01 AI Sales Forecasting | 销售预测、财务业务规则、需求调研和蓝图 | `AI_Sales_Forecast_User_Requirements_Tracker.xlsx`、`AI_Sales_Forecast_Business_Logic_Rules_and_Process.docx` |
@@ -22,3 +24,5 @@
 ## English quick start
 
 Start with the [shared working memory for the five CTF projects](knowledge/CTF_五项目共享工作记忆.md), then use the project table to find the relevant source. Use the SBUX material as a reference case and verify whether CTF adopted any practice before describing it as a CTF decision. Check the latest applicable primary evidence, state the status and effective date, and cite repository-relative paths. If a source is missing or records conflict, identify the gap and qualify the answer.
+
+For earlier decisions, read the [9 December 2026 cross-project snapshot](knowledge/projects/04%20Project%20Connections/ctf_all_projects_master_memory_2026_12_09.md). The [memory version manifest](sync/knowledge-versions.json) lists the current files and repository paths.
