@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-11 傍晚｜Sampson 发给 Vivian 的英文周报
+
+[12 月 11 日 17:57 发出的邮件及内嵌周报](https://chatgpt.com/library?file_id=libfile_fde3_f-bf4aef726cfc81918b9896e44b77655c_15583dc88e508191963b6ed2390f4d47&account_id=personal)覆盖 12 月 7–11 日，下周为 12 月 14–18 日。以图中英文版为本期已发送内容。邮件下方是 Vivian 的原始周会邀请，没有本期审批意见。原会邀显示的 12 月 17 日 14:30–15:30 属于财务系统周会，不能据此确定意臣专题时间。
+
+| 项目 | 本期实发重点 | 下次跟进 |
+| --- | --- | --- |
+| AI Sales Forecast | 调研接近尾声。内地同店计算、定价商品价格带和换新抵扣原则已对齐。12 月 3 日及 8 日三方确认跨系统流程及版本管理规则。 | 先由 Anita 和 Wing 确认业务流程及 AI Trendline 的用法，再定完整滚测时间表。实发稿用 Wing，早期资料写作 Win。12 月 17 日计划与意臣讨论未决问题及 Trendline Actualization。 |
+| Planning Tool | 12 月 7 日通报一期 UAT 已签收，41 项解决、3 项转二期。市场填报、集团合并。两类费用模板由市场直接上传，部分用户尚未测试 A&P 和 Professional Fee 模板。 | 15 日与 Dennis 核部署，16 日 Sampson 主持周会，确认 SSO、权限及手册。18 日 Sampson 休假，团队先讲 9+3，再分损益、库存、资本开支培训。23 日为新增内部演练，Novus 确认支持 21、22、29 日。 |
+| DSC / o9 | 港澳及海外 MFP 测试完成，期初库存未导入，成品 OTB 待复核。各团队已交年度数据，内地试运行采用 FY27 8+4，实际数截至 11 月。 | 14 日与 o9 澄清 CoC 基期、WOC 与周转定义、未结生产订单口径，再统一共用字段命名。争取 15 日完成成本法下期末库存、周转及剔除加盟批发库存的验证。继续跟进内地 8+4 数据提交。 |
+
+本期英文标题为 **Finance Systems Weekly Update**，署名 Sampson Sun。沿用一页红灰四列表格，栏目为 Project & status、1. This week's progress、2. Risks & dependencies、3. Next week / near-term plans。三方结论并入 AI Sales Forecast。英文实发版突出影响排期的业务决策，财务字段反馈条数等明细留作核对。
+
 ## 2026-12-11 下午｜给 Vivian 的三项项目更新
 
 | 项目 | 已核对的进展 | 后续跟进 |
