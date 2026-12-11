@@ -1,5 +1,16 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-11｜AI SF 调研收口与 DSC 字段澄清
+
+| 向 Vivian 同步的事项 | 已核实的进展与下一步 |
+| --- | --- |
+| AI SF 调研收口 | 需求收集接近尾声，尚余 SSSG 计算规则和准确率专题；准确率场次暂拟约 12 月 28 日。韩慧已汇总未决问题及缺失资料，SSSG 会延长至 1 小时但仍先处理重点，余项另约专项 Q&A。意臣还需安排一次 Interim Insights 会议；这些均为工作计划，不代表蓝图已签认。 |
+| Trendline Actualization | Ivy 明确要求讨论 Actualization。需让意臣说明实际数覆盖期间、未来预测保留、版本和审计追溯、与 PT 的金额对账，以及人工修正何时退出；不能把月初动作默认写成重跑整版 Trendline。 |
+| 蚕食效应与新需求 | 需求研究需区分新品／新系列的真实增量和既有品类转移，防止 Trendline 与 What-if 重复计数，并用历史数据验证蚕食强度及持续时间。并行 9+3、Budget、13 周 Outlook、关店日期及部分重批等目前是测试场景，不是批准规则；SBUX 保持参考案例。 |
+| DSC 字段命名 | Finance 已收集 Rita、黄元凤、卢傲环和沈娜意见，但仍需 o9 解释现有字段。12 月 11 日反馈表的 K 列有 5 个酒红字待澄清字段，涉及平均售价滚测／季度目标／差异、销售银码 CoC% 及商品目标销售银码。拟下周一约 30 分钟 Q&A；在定义未清前不提交最终名称。 |
+
+依据为[AI SF 调研安排](https://chatgpt.com/library?file_id=libfile_fde3_f-14aaaacadf108191bfd8854f07193758_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[韩慧邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-78d4410d7f288191b579ebfba9ad0ab2_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[Ivy 的 Actualization 回复](https://chatgpt.com/library?file_id=libfile_fde3_f-a44138d67d3481918f1a603768b2be35_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[SBUX CTF 评审表](https://chatgpt.com/library?file_id=libfile_fde3_f-2f8517e11df081919533f06e86de03fe_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[DSC 沟通截图](https://chatgpt.com/library?file_id=libfile_fde3_f-40059a0c1d88819184dffc0a2f145f07_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[Finance 反馈表](https://chatgpt.com/library?file_id=libfile_fde3_f-a93196ea15bc8191b65d374696fdca8d_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
 ## 2026-12-10 下午｜Vivian 年假交接与字段命名复核
 
 | 向 Vivian 同步的事项 | 已核实的进展与下一步 |

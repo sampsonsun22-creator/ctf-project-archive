@@ -1,5 +1,17 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-11｜需求调研收口、Actualization 与蚕食效应验证
+
+**收口安排仍是工作计划。** Sampson 已向 Ivy 汇报需求收集接近尾声，尚余 SSSG 计算规则及准确率专题，准确率场次暂拟约 12 月 28 日。韩慧已把未决问题及缺失资料汇入 Question List，并将 SSSG 会延长至 1 小时；因时间仍不足，先处理关键项，余项另约专项 Q&A。意臣还需安排一次 Interim Insights 会议。以上不代表需求、模型假设或蓝图已经签认。[调研安排](https://chatgpt.com/library?file_id=libfile_fde3_f-14aaaacadf108191bfd8854f07193758_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [韩慧邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-78d4410d7f288191b579ebfba9ad0ab2_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+**Actualization 是必须闭环的蓝图议题。** Ivy 明确要求讨论 Trendline Actualization，进一步支持 12 月 10 日的边界：月初 Actuals 到位后的常规动作不能默认理解为重跑整版 Trendline。意臣需说明实际数截点与覆盖期间、未来预测保留、同版／新版本处理、审计追溯、与 Planning Tool 接收金额的对账，以及来源型人工调整何时退出；当前没有新增批准规则或实现回执。[Ivy 回复](https://chatgpt.com/library?file_id=libfile_fde3_f-a44138d67d3481918f1a603768b2be35_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+**新增验证问题聚焦净增量而非毛影响。** 新品／新系列的研究需区分真实新需求与既有品类转移，避免 Trendline 和 What-if 对同一举措重复计数并抬高 RSV；用历史数据验证蚕食强度和持续时间，再决定是否、如何入模。[关键问题截图](https://chatgpt.com/library?file_id=libfile_fde3_f-274346653a808191a15c954878b94357_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+**把并行版本、门店生命周期及修正退出做成测试场景。** 新整理的评审表列出 FY27 9+3、FY28 Budget、13 周 Outlook 并行运行，门店关闭日期前移、正式门店数临时修正、特殊销售目标／RGM 调整、部分重批、空值／零值／撤回旧修正及实际数重述等场景。它可用来补蓝图问题、UAT 及异常恢复案例，但不是业务批准清单。[SBUX CTF 评审表](https://chatgpt.com/library?file_id=libfile_fde3_f-2f8517e11df081919533f06e86de03fe_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+**参考边界不变。** Starbucks／SBUX 的做法仅用于案例比较；Planning Tool 的名称也只用于识别跨系统概念。CTF 的版本、计算、Actualization、审批和发布规则仍以本项目后续签认及测试证据为准。
+
 ## 2026-12-10｜月底预跑与月初 Actualization 的蓝图要求
 
 **滚测时序进一步明确。** FP&A 通常在滚测前一个月月底开始编制，Anita 团队需要在月初与业务负责人先行复核，再进入 Karen 审阅。AI Trendline 因此不能固定等到月初实际数全部齐备后才首次运行；工作方向是在前一月月底先跑 Trendline，为月初业务对齐留出时间。Topline 暂以每月 9 日供 OTB 使用为参考节点，完整业务流程仍待 Anita 与 Win 团队对齐后再锁定。[12 月 10 日会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-22cbaa6754048191a4c5027ffb9f1a1f_15583dc88e508191963b6ed2390f4d47&account_id=personal)

@@ -1,6 +1,20 @@
 # CTF 五项目共享工作记忆
 
-版本：v154 · 2026-12-10。补入 DSC／o9 字段命名复核的责任、时限与未决边界；保留 Vivian 年假期间的 Planning Tool 一期交接、培训与 Dry Run 调整。
+版本：v155 · 2026-12-11。补入 AI SF 调研收口、Trendline Actualization 与蚕食效应验证议题，以及 DSC／o9 字段命名的 Finance 反馈和待澄清字段。
+
+## 12 月 11 日｜AI SF 调研收口、Trendline Actualization 与待验证议题
+
+- **调研进入收口，不等于需求已签认。** Sampson 向 Ivy 汇报，需求收集接近尾声，尚余 SSSG 计算规则和准确率专题（准确率场次暂拟约 12 月 28 日）。韩慧已把未决问题及缺失资料整理进 Question List，并把 SSSG 会延长至 1 小时；因无法覆盖全部问题，会议先处理重点，余项另约专项 Q&A。意臣还需再安排一次 Interim Insights 会议。以上是调研与澄清安排，蓝图、模型规则及完成日仍以后续书面确认和交付为准。[调研安排截图](https://chatgpt.com/library?file_id=libfile_fde3_f-14aaaacadf108191bfd8854f07193758_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [韩慧邮件截图](https://chatgpt.com/library?file_id=libfile_fde3_f-78d4410d7f288191b579ebfba9ad0ab2_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **Actualization 必须单独讨论。** Ivy 明确提出需要讨论 Trendline 的 Actualization，进一步确认 12 月 10 日记录的月初实际化不能只按“例行重跑整版”处理。待意臣在蓝图中说明实际数覆盖期间、预测保留、版本及审计追溯、与 PT 接收金额的对账，以及人工调整何时退出；当前没有新增批准规则。[Ivy 回复截图](https://chatgpt.com/library?file_id=libfile_fde3_f-a44138d67d3481918f1a603768b2be35_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **把蚕食效应和新需求识别列为验证问题。** 调研需区分新品／新系列带来的真实增量与既有品类转移，防止 Trendline 与 What-if 对同一影响重复计数、抬高 RSV，并用历史数据验证蚕食强度及持续时间。配套评审表还列出并行 FY27 9+3、FY28 Budget、13 周 Outlook、门店关闭日期变化、特殊目标／RGM 调整、部分重批和旧修正退出等场景；这些是 CTF 待验证问题，不是已批准逻辑。[关键问题截图](https://chatgpt.com/library?file_id=libfile_fde3_f-274346653a808191a15c954878b94357_15583dc88e508191963b6ed2390f4d47&account_id=personal) · [SBUX CTF 评审表](https://chatgpt.com/library?file_id=libfile_fde3_f-2f8517e11df081919533f06e86de03fe_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- **案例边界不变。** Starbucks／SBUX 材料只用于发现问题和设计测试；Planning Tool 名称可作跨系统识别参考，均不自动成为 CTF 的版本、计算或审批规则。
+
+## 12 月 11 日｜DSC／o9 字段命名 Finance 反馈及 Q&A
+
+- Finance 已收集 Rita、黄元凤、卢傲环和沈娜的建议，但仍有多项现有字段含义不清。Sampson 拟先把红色项请 o9 解释，再于下周一约 30 分钟 Q&A；Finance 只有在理解业务定义后才能给出名称建议，当前没有最终字段字典或系统采纳回执。[沟通截图](https://chatgpt.com/library?file_id=libfile_fde3_f-40059a0c1d88819184dffc0a2f145f07_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+- 12 月 11 日 Finance 反馈表共 429 个资料行；Rita、沈娜、黄元凤建议列分别有 4、10、34 个非空项。K 列有 5 个酒红字待澄清字段：`财务目标平均售价上轮滚测$`、`财务目标平均售价季度目标$`、`财务目标平均售价当期vs季度目标差异$`、`财务目标销售银码CoC%`、`商品目标销售银码$`。这些只是待解释对象；Caroline、Sampson 及各 Finance 建议列均不是最终批准名称。[Finance 反馈表](https://chatgpt.com/library?file_id=libfile_fde3_f-a93196ea15bc8191b65d374696fdca8d_15583dc88e508191963b6ed2390f4d47&account_id=personal)
+
+前版记录：版本：v154 · 2026-12-10。补入 DSC／o9 字段命名复核的责任、时限与未决边界；保留 Vivian 年假期间的 Planning Tool 一期交接、培训与 Dry Run 调整。
 
 ## 12 月 10 日｜DSC／o9 MFP 与 OTB 字段命名复核
 
