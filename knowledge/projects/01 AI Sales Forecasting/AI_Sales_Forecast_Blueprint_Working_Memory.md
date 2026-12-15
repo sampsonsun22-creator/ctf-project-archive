@@ -1,5 +1,16 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-15｜o9 环境阻塞与月度汇报状态
+
+**环境风险已升级，但尚未恢复闭环。** 意臣在 o9 preprod 租户 CTFYechtech（5213）已导入 reference dataset，并可在 Data Status 看到数据；业务视图 Demand Planner Workspace → Transactional Data → Month To Date 仍为空。按配置指南，原始数据还需经 `o9DP010DailyRefresh` 加工；配置 Python 依赖时发生安装超时，供应商同时报告软件包源无法连通。12 月 11 日已建立工单 703038，12 月 14 日环境又因安全原因临时停机。当前没有环境恢复时间、同批样例完整跑通或业务视图复测通过的证据，因此不能把“已导入”写成“数据已可用于模型验证”。
+
+**蓝图与测试新增控制点。** 环境恢复后应使用同一批样例依次留存原始导入、Daily Refresh 加工、业务视图显示及金额／行数核对证据，并记录恢复时间和实际受阻时长。DSC Solution 当前可见，但 DSC 仍处 UAT；只先核可复用维度、事实表及权限，不直接加载其方案。意臣、ICC 与 o9 还需确认依赖包由谁安装、正式工单时限、可并行替代路径及单租户下跨项目变更的影响。
+
+**月度汇报中的阶段状态。** 12 月 15 日汇报材料将 8 个业务 Topic 标为 7 个已有阶段结论，T8 计划于 12 月 17 日收口需求 Q&A 与 Trendline Actualization；并列出 12 月底需求收口、2027 年 1 月蓝图初版、2 月确认。以上均为汇报中的目标状态和计划节点，不等同于需求、蓝图或里程碑已经签认。三系统全景仍按 Data foundation → AI Trendline → Gate 1 Topline → 门店目标 → o9 执行与 OTB → Gate 2 库存 → PT 三表与 Gate 3 的闭环理解；Gate 的责任、锁版与系统实现继续以签认记录为准。
+
+依据为[意臣环境风险升级邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-fd3190fa5f0c81918be26b749ba7052f_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[12 月 15 日销售预测项目月度汇报](https://chatgpt.com/library?file_id=libfile_fde3_f-3e38868670d48191890bf76df3434908_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+
 ## 2026-12-14｜SSSG 纪要复核与转营门店的验证方法
 
 供应商对同店资格和同比计算的理解基本一致。按 12 月 11 日的规则重算示例表 570 个日期判断，结果全部匹配。蓝图还要说明原门店号如何串联转营前后的销售，日期验证本身无法覆盖这一步。

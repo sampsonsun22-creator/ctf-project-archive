@@ -1,5 +1,18 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-15｜本周新增进展、风险与 Vivian 跟进
+
+| 项目 | 已核实的增量 | 风险／依赖与下一步 |
+| --- | --- | --- |
+| AI Sales Forecast | 月度汇报将 8 个业务 Topic 标为 7 个已有阶段结论，12 月 17 日拟完成需求 Q&A 与 Trendline Actualization 收口；1 月蓝图初版、2 月确认仍是计划节点。意臣已把参考数据导入 o9 preprod，Data Status 可见。 | Month To Date 业务视图仍为空，Daily Refresh 的 Python 依赖安装超时；工单 703038 已建，12 月 14 日又出现安全原因临时停机。需 o9 给恢复时间，并用同批样例完成加工、显示和金额／行数复测；否则环境探索和模型验证不能报完成。 |
+| Planning Tool | FY28 预算将由各地区及专题负责人通过 Planning Tool 向 Group FP&A 提交。12 月 18 日 14:00–15:30 主场培训已通知 EDIT 与 VIEW 用户；15 位 EDIT、16 位 VIEW 的分工已列。 | 与 Dennis 按账号验证 SSO 和只读范围：伍琦需看 CAPEX 及 Ecommerce P&Ls，Anita 与 Liu Yan Zun 需看全部 China Financials；三人均不得上传或编辑。邮件已提出范围，不等于配置和登录已验证。 |
+| DSC / o9 | 12 月 15 日财务字段会明确：期末结果使用 Turnover（Weeks／Days），未来覆盖保留 Target WOC；Revenue 写全，次新店用 PY Opened Store RSV，成品黄金净重需标 FG／Ending／Gold Weight。 | Caroline 未参会，商品侧名称仍待会后同步。ASP／RSV CoC 先从财务界面隐藏，牌面价英文仍向数据治理核实；清稿、系统配置、自然月末库存回传及 OTB 测试签收均未完成。 |
+
+**汇报边界。** AI SF 的 7／8、12 月底收口和 1–2 月蓝图节点是当前汇报计划，不写成签收；Planning Tool 的权限通知不写成账号验证通过；DSC 的财务字段对齐不写成财务与商品两方已逐行定稿。
+
+依据为[AI SF 月度汇报](https://chatgpt.com/library?file_id=libfile_fde3_f-3e38868670d48191890bf76df3434908_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[o9 环境风险升级](https://chatgpt.com/library?file_id=libfile_fde3_f-fd3190fa5f0c81918be26b749ba7052f_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[Planning Tool 培训通知](https://chatgpt.com/library?file_id=libfile_fde3_f-def41e4720d88191a95184bd24fdcddc_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[Ivy 的只读范围回复](https://chatgpt.com/library?file_id=libfile_fde3_f-f5bd63a6e4288191bedec5c5d9852cbb_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[DSC 字段命名会议记录](https://chatgpt.com/library?file_id=libfile_fde3_f-3f6e07103b888191997323104fcc25e7_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+
 ## 2026-12-14｜本周与 Vivian 对齐的三项进展
 
 | 项目 | 已核实的进展 | 接下来要确认 |
