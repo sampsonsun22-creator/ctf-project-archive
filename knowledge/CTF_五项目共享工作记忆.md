@@ -1,5 +1,20 @@
 # CTF 五项目共享工作记忆
 
+## 12 月 15 日下午｜Win 团队纳入 AI Sales Forecast 及三系统集成评审
+
+**Topline 的前端业务主导模式发生变化，Win 团队需尽早正式进入项目。** 未来预算及滚测的销售 Topline 将由 Win／Retail Operations 在前端统筹公司资源、与区域团队对齐目标及业务举措，Finance 在后端提供数据、财务调整和 P&L 支持。AI 学习历史数据形成的 baseline 本身不因组织分工立即改变，但何时运行、谁提供业务 assumption、谁选基线、谁参与区域／货类／门店目标的调整与确认，都需要重新梳理。现有高层闭环预计不会整体推翻，具体操作角色和控制点可能改变。
+
+- Anita 先与 Win 确认项目代表；项目组随后安排约一至两个小时的 immersion／onboarding session，说明当前进度、已讨论的 drivers、蓝图方向及未决事项。Win 团队应在 User Requirement sign-off 前查看相关设计，并对重大修改及时提出意见。
+- 若因新增业务主导方而需要延后，应把范围变化、决策等待及责任来源留痕，不能泛化为 Finance delay。o9 环境未就绪、Finance 关键人员不能参会及 Win 团队新增复核应分别记录。
+- 12 月 15 日项目评审继续把 8 个 Topic 中 7 个阶段结论、12 月底／1 月阶段成果、2 月蓝图确认及 2027 年 8–9 月上线陪跑列为计划；新增 Win 团队参与后，日期须按实际评审和变更影响重新核实，不构成无条件承诺。
+
+**三系统集成的高层方向获得认可，最终文件仍待复核。** 会议重述 Data Lake、Lucanet 与线下 Excel 三类输入，以及 AI SF → Planning Tool → 门店目标 → DSC／o9 的 DP／AP／OTB → 库存与财务报表闭环。Planning Tool 仍分过渡期手工操作及后续系统自动集成两阶段；接口颗粒度和版本控制已形成初步方向，各节点 lead time 尚在内部梳理。管理层认可关键流程图的总体方向，但也明确最终文档出来后应先由 Vivian／Sampson 审阅，与已讨论内容有差异再回到管理层确认；不能据此写成全部接口、版本及责任已经正式签认。
+
+**DSC／o9 AP 的当前边界需要在 AI SF 蓝图和验收中写清。** 当前 Assortment Plan 先把现行业务决定的 F／R／RU 类和重点系列逻辑系统化，重点是 data and process first，减少离线 Excel、增强版本与过程控制；现阶段不是由 AI 自动优化的推荐方案。AP 可反向影响 AI SF 的门店目标分配，AI SF 的门店目标又会影响 o9 OTB，形成滚动闭环。下一阶段才在运行数据和业务反馈基础上逐步优化逻辑并评估 AI 能力。管理层要求后续能说明推荐 AP 是否有效；应设计覆盖率、人工改动率、售罄／滞销、库存与销售达成等验证指标，但本次会议没有批准具体 KPI 或阈值。
+
+依据为[销售预测项目对接安排会](https://chatgpt.com/library?file_id=libfile_fde3_f-91937e3213908191bc22f456cfb5856d_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[业务系统集成调研与进展评审](https://chatgpt.com/library?file_id=libfile_fde3_f-ddeb4df98b188191ac7aafbf6705cd4a_15583dc88e508191963b6ed2390f4d47&account_id=personal)。自动转写中的人名、系统名和口语缩写按上下文规范化；正式责任人及日期仍以书面回执为准。
+
+
 版本：v169 · 2026-12-15。补录 AI Sales Forecast 的 o9 环境风险升级，更新样例数据处理、临时停机、工单 703038 及 DSC 数据复用的跟进状态。
 
 ## 12 月 9–14 日｜AI Sales Forecast 的 o9 样例数据已导入，业务视图仍未显示

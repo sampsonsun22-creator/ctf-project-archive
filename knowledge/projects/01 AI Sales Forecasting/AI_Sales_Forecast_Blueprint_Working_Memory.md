@@ -1,5 +1,18 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-15 下午｜Win 团队纳入蓝图与 AP 验证边界
+
+**Win／Retail Operations 将成为 Topline 前端的重要业务输入方。** 未来预算和滚测中，Win 团队拟统筹公司资源、与区域对齐目标及 Initiatives，Finance 继续负责数据支持、财务调整和 P&L。AI baseline 仍由历史数据学习形成，但运行日历、业务 assumptions、选版及区域／货类／门店目标的参与者需要更新。现有三系统高层闭环预计不会整体推翻，蓝图必须重新标明各步骤的 Owner、Input、Review、Approval 和记录责任。
+
+**纳入顺序。** Anita 先确认 Win 团队代表；项目组随后用一至两个小时说明当前进度、drivers、流程设计及未决项，并在 User Requirement sign-off 前让其复核。重大变更及其排期影响须单独登记，不能笼统归因于 Finance。蓝图需保留旧角色设计、变更原因、决定日期和新责任人。
+
+**三系统流程仍是方向认可，不是全部签认。** Data Lake／Lucanet／线下 Excel 输入、AI Trendline、Planning Tool 财务调整、AI 门店目标、o9 DP／AP／OTB、库存及财务报表的高层闭环获得口头认可；最终文档仍需 Vivian／Sampson 先审，与讨论不一致的内容再回管理层确认。接口字段、版本、lead time 和自动化阶段继续保持待确认状态。
+
+**AP 当前是 data and process first。** o9 先系统化现有 F／R／RU 类、重点系列和人工业务规则，重点是替代离线 Excel 并建立过程与版本控制；现阶段不是 AI 自动生成的最优推荐。AP 会影响 AI SF 的门店目标分配，AI 门店目标又会影响 o9 OTB。后续运行一段时间后，才用数据与业务反馈逐步优化规则并评估 AI。应在蓝图／UAT 设计 AP 覆盖率、人工改动率、售罄／滞销、库存及销售达成等候选指标；本次没有确认具体 KPI、阈值或验收方法。
+
+依据为[12 月 15 日项目对接安排会](https://chatgpt.com/library?file_id=libfile_fde3_f-91937e3213908191bc22f456cfb5856d_15583dc88e508191963b6ed2390f4d47&account_id=personal)和[业务系统集成调研与进展评审](https://chatgpt.com/library?file_id=libfile_fde3_f-ddeb4df98b188191ac7aafbf6705cd4a_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+
 ## 2026-12-15｜o9 环境阻塞与月度汇报状态
 
 **环境风险已升级，但尚未恢复闭环。** 意臣在 o9 preprod 租户 CTFYechtech（5213）已导入 reference dataset，并可在 Data Status 看到数据；业务视图 Demand Planner Workspace → Transactional Data → Month To Date 仍为空。按配置指南，原始数据还需经 `o9DP010DailyRefresh` 加工；配置 Python 依赖时发生安装超时，供应商同时报告软件包源无法连通。12 月 11 日已建立工单 703038，12 月 14 日环境又因安全原因临时停机。当前没有环境恢复时间、同批样例完整跑通或业务视图复测通过的证据，因此不能把“已导入”写成“数据已可用于模型验证”。

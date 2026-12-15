@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-15 下午｜向 Vivian 同步的新增组织与流程变化
+
+| 事项 | 已核实进展 | Vivian 回来后需确认 |
+| --- | --- | --- |
+| Win 团队加入 | 未来预算及滚测 Topline 拟由 Win／Retail Operations 在前端统筹资源、与区域对齐目标及 Initiatives，Finance 提供数据、财务调整和 P&L 支持。高层流程预计不会整体推翻，但操作角色会变化。 | Anita 确认 Win 代表；项目组安排一至两个小时 immersion session，并在 User Requirement sign-off 前让其复核。更新流程 RACI、输入时间和审批点。 |
+| 排期与责任留痕 | 管理层要求把 o9 环境、Finance 参会限制和新增 Win 复核造成的影响分别记录，不能笼统写成 Finance delay。 | 建立变更及 delay log，记录原因、责任方、决定日期、影响节点和恢复计划；再核 1 月初稿、2 月确认及 8–9 月上线目标。 |
+| 三系统集成 | 关键高层流程图方向获得口头认可；PT 仍按手工过渡及后续自动集成两阶段，颗粒度与版本控制已有初步方向。 | 最终文件由 Vivian／Sampson先审，发现与会议讨论不一致再请管理层确认。Lead time、字段、版本和责任尚未全部签认。 |
+| DSC／o9 AP | 当前 AP 是把既有 F／R／RU 类和重点系列业务逻辑系统化，先解决 data、process、版本和离线 Excel 问题；暂不是 AI 自动优化推荐。AP 与 AI 门店目标、o9 OTB 双向影响。 | 后续定义如何证明 AP 有效，候选包括覆盖率、人工改动率、售罄／滞销、库存及销售达成；本次未定 KPI 和阈值。 |
+
+依据为[项目对接安排会](https://chatgpt.com/library?file_id=libfile_fde3_f-91937e3213908191bc22f456cfb5856d_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[集成调研与进展评审](https://chatgpt.com/library?file_id=libfile_fde3_f-ddeb4df98b188191ac7aafbf6705cd4a_15583dc88e508191963b6ed2390f4d47&account_id=personal)。以上为已讨论方向和待办，不代表 Win 团队已接受角色、最终流程已签认或 AP KPI 已批准。
+
+
 ## 2026-12-15｜本周新增进展、风险与 Vivian 跟进
 
 | 项目 | 已核实的增量 | 风险／依赖与下一步 |
