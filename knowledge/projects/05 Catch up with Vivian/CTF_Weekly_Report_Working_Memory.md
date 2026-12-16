@@ -1,5 +1,16 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-16 晚间｜Planning Tool 培训准备与 SSO 风险更新
+
+| 已核实进展 | 风险／依赖与下一步 |
+| --- | --- |
+| Sampson 已向参训人员发出 12 月 18 日 14:00–15:30 End-User Training 邮件，并附中英文用户手册 v1.0；所有 EDIT 与 VIEW 用户须在培训前完成登录及 Dashboard／Report 访问检查。缺席者会后收录影链接，并须在开始 Dry Run 前看完。 | SSO 仍是“预计 12 月 17 日完成”，尚无 Dennis 完成后台配置、全员试登录或逐人验权回执。登录或访问异常须尽快同时交 Sampson 和 Vivian 跟进。 |
+| SSO 配置表已有 33 位具名用户工号；17 位 EDIT（含 3 位管理员）及 16 位 VIEW 与培训角色基本对应。 | 配置前核 Vivian 工号前导空白、Arthur 7 位工号及 Jess 两个邮箱域名；另实测伍琦可看 CAPEX／电商 P&L、Anita 与 YZ 可看全部中国财务数据且三人均只读。 |
+| v1.0 中英文手册均为 88 页，新增公司邮箱／空密码／工号 SSO 登录指引及 MFA 附录。 | 英文版第 12、14、79 页的 `toe`、`natually`、`crush` 仍未修正；BS／CF 仍无独立操作章节。培训可现场补充，下一版手册应修文并补明确指引。 |
+| 周会确认培训用版本与 Dry Run 版本分开，培训时锁定相关版本；本次 Dry Run 不演练 Actualization。 | 一月如更新 12 月实绩出错，可评估复制空版本或只清指定模块，再于首周重交含 12 月实绩的 9+3；这是备选方案，尚未批准为例行重置流程。 |
+
+依据为[已发送培训邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-c59be0e1d9408191b278e0c23eaf56fb_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[英文用户手册 v1.0](https://chatgpt.com/library?file_id=libfile_fde3_f-99d705ac294c8191b957b95c1e550d43_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[中文用户手册 v1.0](https://chatgpt.com/library?file_id=libfile_fde3_f-7702c01057b88191a894a2c9956d6af3_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[SSO 配置表](https://chatgpt.com/library?file_id=libfile_fde3_f-e2433b902c608191a37a50812f56c159_15583dc88e508191963b6ed2390f4d47&account_id=personal)及 12 月 16 日周会记录。邮件已发不等于 SSO、权限或培训完成。
+
 ## 2026-12-16｜给 Vivian 的阶段材料复核与近期行动
 
 | 项目 | 已核实的增量 | 风险／依赖与下一步 |

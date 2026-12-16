@@ -1,6 +1,114 @@
 # CTF 五项目共享工作记忆
 
-版本：v171 · 2026-12-16。合并五项目导出资料，补入意臣阶段初稿 V2 复核、Wing 团队分工、三系统接口及培训准备的核对结果。
+版本：v176 · 2026-12-16。补核 Planning Tool 一期 EUT 用户手册 v1.0 的英文文字及 BS／CF 章节，保留仍需修订的材料缺口。
+
+## 12 月 16 日｜Planning Tool 用户手册 v1.0 仍需修订的材料缺口
+
+中英文 v1.0 已作为 EUT 正式附件发出，但**版本号前进不等于 v0.5 的审阅问题已全部关闭**。本轮以两份 88 页原件逐页核对后，保留下列培训后修订项：
+
+- **英文文字仍未改。** 英文版第 12 页仍写 `rolls up toe HKMO entity`，第 14 页仍写 `natually users cannot`，第 79 页仍将连接异常写作 `may crush`。中文版已用正确中文表达相应意思；下一英文版仍应分别改为 `to`、`naturally` 及 `crash` 或更准确的连接失败表述。
+- **BS／CF 独立操作章节仍缺。** v1.0 的目录、范围和培训议程均列 Balance Sheet／Cash Flow，导入说明也列 `Standard`；但正文从 P&L 转入 NOP、CAPEX、Inventory／OTB 后，未见独立的 BS／CF 操作章节。EUT 可现场补充，正式材料仍应补页或明确另附指引。
+
+前版记录：版本：v175 · 2026-12-16。确认 Planning Tool 一期 EUT 中英文手册 v1.0 已发出，更新试登录要求，记录三处待核实的导入说明。
+
+## 12 月 16 日｜Planning Tool 一期培训材料与登录安排
+
+**Sampson 于 17:27 发出[培训邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-c59be0e1d9408191b278e0c23eaf56fb_15583dc88e508191963b6ed2390f4d47&account_id=personal)。** 邮件附件与单独上传的[中文手册 v1.0](https://chatgpt.com/library?file_id=libfile_fde3_f-7702c01057b88191a894a2c9956d6af3_15583dc88e508191963b6ed2390f4d47&account_id=personal)和[英文手册 v1.0](https://chatgpt.com/library?file_id=libfile_fde3_f-99d705ac294c8191b957b95c1e550d43_15583dc88e508191963b6ed2390f4d47&account_id=personal)逐字节一致，各 88 页。后续 EUT 引用这两版，v0.5 保留作审阅历史。v172 中材料待发的状态已更新。
+
+- **12 月 17 日（周四）**预计完成 SSO 配置。按 Sampson 拟发的 Teams 提醒，配置完成后由 Dennis 或 Sampson 在群内通知，所有 EDIT 和 VIEW 用户务必在**周四下班前**试登录。暂未见群通知已发、全员开通或验权完成的回执。v174 名单与权限待核项继续跟进。
+- **12 月 18 日（周五）14:00–15:30** 在 Teams 举行 EUT 主场（香港／北京时间）。已发邮件要求两类用户在 14:00 前确认能登录并访问所需 Dashboard 和报表。提前阅读材料，操作问题可在培训时提出。登录失败、权限异常或会前需澄清的事项及时联系 Vivian 和 Sampson。缺席者须在本人开始 Dry Run 前看完会后分享的录影。
+- **登录步骤（第 7 页，MFA 见第 82–88 页）**。在 Planning Tool 首屏填写 CTF 公司邮箱，密码留空，点击 Sign In。跳转至公司 SSO 页面后用工号验证，按提示完成 MFA，无需另设 Adaptive 密码。
+
+### 培训前建议请 Dennis 核实的三处导入说明
+
+中英文 v1.0 的相关图表一致。以下差异尚未取得系统验证结果，涉及这些科目时请同时查阅本表与 v173 的[导入截图](https://chatgpt.com/library?file_id=libfile_fde3_f-ff2523a7e3a08191b5ad55e8a8ab07fe_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+| 项目 | 资料差异 | 建议核实 |
+| --- | --- | --- |
+| SG&A / Other Expense | 第 46 页指向 004，截图第 43 行指向 Standard。第 61 页把 SG&A 和 Other Income 列于 Standard，未列 Other Expense。 | 分别核对费用与收入科目的实际模板，避免把 Other Income 和 Other Expense 混用。 |
+| RM Gold OTB | 第 46 页及截图第 54 行归入 016。第 76 页把 Raw Material OTB – Gold (Kg) 及 Above 100K 项列在 017。 | 按科目代码、单位和维度核实黄金原料的目标表。FG OTB 为 016，RM Non-Gold OTB 为 017，两处一致。 |
+| 014 存货调整 | 第 74 页图和第 77 页正文指向 CN / HKMO (Only)，正文称 Entity Total。同页表格将 Inventory Adjustment、Provision、Gold Cost、Other Adjustment 标为 Market Total。 | 确认允许导入的具体 Level 及代码，避免将市场和实体层级混用。 |
+
+### 培训与演练操作索引
+
+- **范围与版本（第 2–6、23–25 页）**。一期 FY28 预算沿用 Excel 测算，在系统提交、合并和管理版本。第 6 页以 9+3 展示完整流程。[12 月 16 日周会](https://chatgpt.com/library?file_id=libfile_fde3_f-8df43d6eb74881919a39c9b40ddf9d5d_15583dc88e508191963b6ed2390f4d47&account_id=personal)明确本次 12 月 21 日起的 Dry Run 不演练 Actualization，培训版本另设。第 11–13 页沿用 v0.5 层级图，不能用来确认 HJ 和 SCM 抵销层级已调整。
+- **导入和复核（第 34–35、43–55、79–81 页）**。每次下载新模板，保留工作表名和首行表头。Standard 保留 Split Label 列并留空。Code 必填，Name 可选。离线名称可先填在 Code 列，再映射至已有维度、科目及层级。目标为 (Only) 时映射父层级，明细选叶节点。空白不会清除原值，单个数值可填 0 覆盖，批量清理请管理员处理。用 Explore Cell 和 Audit Trail 追溯差异。
+- **分模块实操（第 59、65、69–71、74 页）**。Signature Collection RSV 在 Group (Only) 填报，Non-Collection 以差额公式向后复制，核对 Topline RSV。NOP 到 NP 在 Group (Only) 关闭 Copy Formula Mode，将第 1–2 行 NGP/NOP 以数值复制至第 4–5 行。门店 CAPEX 按面积与对应店型、层级及期间费率计算，分期查 Row Details。China Retail (Only) 分 Self-operated 和 Consignment，其他 Retail (Only) 选 Store Uncategorized。
+
+前版记录：版本：v174 · 2026-12-16。核对 Planning Tool 的 SSO 用户清单、培训名单和只读权限要求，补入三处配置前需核实的资料。
+
+## 12 月 16 日｜Planning Tool 一期 SSO 用户清单核对
+
+**33 位具名用户均已填入 USERID，去除首尾空白后无重复。** [Configuration of SSO.xlsx](https://chatgpt.com/library?file_id=libfile_fde3_f-e2433b902c608191a37a50812f56c159_15583dc88e508191963b6ed2390f4d47&account_id=personal) 中 `End_Users` 的 A–K 列与 [12 月 10 日用户名单](https://chatgpt.com/library?file_id=libfile_fde3_f-2f6cb258be608191ad1d3cefbd97252e_15583dc88e508191963b6ed2390f4d47&account_id=personal)逐格一致，L 列新增 USERID。此表已补齐工号，尚无 Dennis 完成后台配置或全员试登录的回执。仍按周会安排，预计 12 月 17 日完成配置，18 日 14:00 培训前试登录。
+
+- **名单对应。** 第 5–21 行是 17 位具名 EDIT（含 3 位管理员），第 22 行为 HQ 占位，第 23–24 行预留。第 29–44 行是 16 位 VIEW。Vivian 和 Sampson 以外的 15 位 EDIT 及 16 位 VIEW 均与培训通知的姓名和角色匹配。
+- **邮件去重。** [本次上传的培训通知副本](https://chatgpt.com/library?file_id=libfile_fde3_f-5fff26850fd8819198a9fa0a81f4f475_15583dc88e508191963b6ed2390f4d47&account_id=personal)与 Vivian 12 月 15 日 08:53 原通知的邮件编号、邮件头和正文相同，沿用同一记录。31 位收件人与表中参训名单按邮箱匹配 30 位，另 1 位 Jess Mok 的邮箱域名差异见下表。
+
+### 建议与 ICC 和 Dennis 核对的三处资料
+
+| End_Users 位置 | 核对结果 | 处理建议 |
+| --- | --- | --- |
+| L5 · Vivian Lau | USERID 开头有制表符和换行符。 | 核对传入后台的值是否已去掉前导空白。 |
+| L42 · Arthur Leung | USERID 为 7 位字母数字组合，其余 32 人清除空白后均为 8 位。 | 与 ICC 核实原始标识，保留字母和原长度，不自行补零。 |
+| D37 · Jess Mok | 配置表使用 @chowtaifook.com，培训邮件收件地址使用 @heartsonfire.com。 | 确认两者是否为同一账号的别名，并核实 SSO 实际绑定身份。 |
+
+**业务权限仍须单独验证。** [Ivy 12 月 15 日 09:40 补充要求](https://chatgpt.com/library?file_id=libfile_fde3_f-f5bd63a6e4288191bedec5c5d9852cbb_15583dc88e508191963b6ed2390f4d47&account_id=personal)继续适用。伍琦应可查看 CAPEX 和电商 P&L，Anita 和 YZ 应可查看全部中国区财务数据。新表第 31、33、34 行仍分别列集团全层级、China Market、China Market，Dashboard 与 Reporting 只读范围均为 All。需核实实际可见范围及只读限制，不能凭 USERID 已填写判断权限已生效。
+
+前版记录：版本：v173 · 2026-12-16。补入 Planning Tool 按模板导入的 17 项数据源与目标表对照，明确 SG&A / Other Expense 及各周期 SSSG 的入口。
+
+## 12 月 16 日｜Planning Tool 一期 · Submit by Template 导入指引
+
+依据 Sampson 提供的 [Submit by Template — Import Guide 截图](https://chatgpt.com/library?file_id=libfile_fde3_f-ff2523a7e3a08191b5ad55e8a8ab07fe_15583dc88e508191963b6ed2390f4d47&account_id=personal)第 38–57 行整理，供 EUT 和 Dry Run 查阅。第 43 行明确 **SG&A / Other Expense 选择 `Standard`**。此前 UAT 摘要中 `004` 对应的描述为 SG&A／Other Income 及 Reported GP／OP，后续查本图的费用导入入口时以第 43 行为准。截图未列出 Other Income、Reported GP／OP、A&P 或 Professional Fee 的独立映射，不能据此判断这些入口有变或 004 已停用。
+
+| 原图行号 | 数据源（To Import） | 目标表（Import into Sheet） |
+| --- | --- | --- |
+| 40 | Store count (Store type) | `001_Store Planning` |
+| 41 | Store count (Store concept) | `002 Store Concept Planning` |
+| 42 | RSV/Qty/Revenue/COGS | `003_Revenue , COGS Planning` |
+| 43 | SG&A / Other Expense | `Standard` |
+| 44 | SSSG (M) | `001_Store Planning` |
+| 45 | SSSG (QTR) | `005_SSSG_Quater` |
+| 46 | SSSG (HY) | `006_SSSG_HY` |
+| 47 | SSSG (FY) | `007_SSSG_FY` |
+| 48 | Signature Collection RSV | `018_Signature Collection` |
+| 49 | Balance Sheet | `Standard` |
+| 50 | Cashflow | `Standard` |
+| 51 | Key Metrics | `013_Key Metrics` |
+| 52 | Inventories | `014_Inventories` |
+| 53 | Inventories (Gold Balance) | `015_Inventories Supplement (no Prod Category)` |
+| 54 | FG OTB / RM Gold OTB | `016_FG/RMGold OTB` |
+| 55 | RM Non-Gold OTB | `017_RM Non-Gold OTB` |
+| 56 | FX rate | `Standard` |
+
+- **SSSG 按周期选表。** 月度与按 Store type 统计的门店数共用 001，季度、半年、全年分别用 005、006、007。第 45 行保留截图拼写 `Quater`。月度 SSSG 和 Signature Collection RSV 的入口与 11 月 17 日复核结果一致。
+- **库存与 OTB 分开。** Gold Balance 使用不含产品类别的 015 补充表。成品 OTB 和黄金原料 OTB 共用 016，非黄金原料 OTB 使用 017。
+- **第 57 行的映射说明。** 来源中的 Dimension、Level 和 Account 可采用不同格式，导入时系统会提示用户映射至 Workday Adaptive 已有项目。仍需核对匹配结果，不能假设系统会自动创建缺失项。此图用于查找导入入口，未验证具体账号权限或导入结果。
+
+前版记录：版本：v172 · 2026-12-16。补入 Planning Tool 周会结论，更新 SSO 试登录、12 月 18 日培训实操、缺席人员跟进及 9+3 演练预案。
+
+## 12 月 16 日｜Planning Tool 一期周会与培训准备
+
+**生产环境已就绪，预计 12 月 17 日（周四）完成参训用户的 SSO 账号配置。** 12 月 18 日（周五）主场培训为 14:00–15:30（香港／北京时间），安排现场实操。按 Sampson 的会后要求，所有 EDIT 和 VIEW 用户均应在培训前登录一次。
+
+依据 [12 月 16 日 14:57–15:28 会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-8df43d6eb74881919a39c9b40ddf9d5d_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[原始录音](https://chatgpt.com/library?file_id=libfile_fde3_f-818fb5224c3c8191bf4e3bae2c791f42_15583dc88e508191963b6ed2390f4d47&account_id=personal)关键段落。下列时间为录音位置。主场时间沿用 Vivian 12 月 15 日通知，分场按会邀。
+
+### SSO 和访问权限（04:54–09:47）
+
+- Dennis 确认已归档 UAT 版本、清理测试内容。Sampson 和 ICC 李妙丹已通过 SSO 登录生产环境。首阶段对接完成，仍待李妙丹把用户工号交给 Dennis 做后台配置。Dennis 收到后争取当天处理，周四开放试登录。全员登录及按角色验权结果待核，尤其是 Ivy 12 月 15 日补充的伍琦电商 P&L、Anita／YZ 中国区全部财务数据只读范围。
+- 当前在 Planning Tool 首屏输入用户名，密码栏留空，点击 **Sign In**，再按公司 SSO 页面提示验证。外网登录可能需额外验证，可参照材料附录（25:33–27:39）。ICC 期望通过专用链接直接进入公司认证页，Dennis 将向 Workday 查询可行性及替代方式。
+
+### 培训及后续分工
+
+- **会前通知。** Dennis 负责整理英文稿并核对中文译名。Sampson 拟随邮件提供中英文材料，提醒用户预读、试登录并核对所需页面。操作问题可在会上集中提出。登录失败、权限异常或会前需澄清的事项，及时同时告知 Sampson 和 Vivian。本次为邮件草拟，未确认材料已发出。
+- **培训实操（14:45–20:12）。** Dennis 将单建培训版本，与 Dry Run 版本分开，演练时锁定培训版本。主场用 Excel 与系统示例帮助用户理解版本和层级，分段演示 Dashboard、报表和数据导入，预留跟做及答疑时间。按个人权限练习，VIEW 用户只查看、下钻。
+- **分模块教学（20:12–25:33、28:54–30:43）。** 讲清多维模板、代码映射、输入与计算科目，以及分次上传的原因。P&L 分场重点带未参加相关 UAT 的 Aaron 逐步完成合并操作，便于他承担演练并与 Yetta 互相替补。CAPEX 讲假设、行明细及报表下钻。Inventory／OTB 讲提交层级、维度切换及市场层级调整。
+- **培训后（25:33–28:46）。** Dennis 将在共享盘持续更新 FAQ。Ivy 请 Sampson 核对出席名单，向未参加者（如 Jay）发送录影链接或共享盘位置，提醒在本人开始 Dry Run 前看完。演练自 12 月 21 日（周一）起按原排期进行。
+
+### 9+3 演练与一月备选方案（09:47–12:30）
+
+本次 Dry Run 不演练 Actualization。Ivy 担心一月更新 12 月实绩时发生操作错误。Dennis 确认可以复制版本但不带数据，或仅清理指定模块（例如仅清 P&L，保留 CAPEX）。若实际更新出错，Ivy 的备选方案是在 2027 年 1 月首周重新提交含 12 月实绩的 9+3。会上未决定例行清空演练数据或要求全员重报。
+
+前版记录：版本：v171 · 2026-12-16。合并五项目导出资料，补入意臣阶段初稿 V2 复核、Wing 团队分工、三系统接口及培训准备的核对结果。
 
 ## 12 月 16 日｜五项目记忆合并与近期跟进
 
