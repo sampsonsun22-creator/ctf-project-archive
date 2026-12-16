@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-16｜给 Vivian 的阶段材料复核与近期行动
+
+| 项目 | 已核实的增量 | 风险／依赖与下一步 |
+| --- | --- | --- |
+| AI Sales Forecast | 已完成意臣 12 月 15 日阶段初稿 V2 的内部复核：81 条逐项意见全部待复核，其中 19 高、58 中、4 低；原 26 项诊断与之有重叠，不重复相加。首批六份材料尚未包含报告引用的正式《需求清单》。 | 请意臣按需求编号补来源、SOW 对应、状态、分期、确认人及修改位置。12 月 17 日用同一版 9+3 样本演示预跑、实绩替换、选版、调整、拆店、对账和异常恢复。Wing／Retail Operations 应在需求签署前完成 onboarding；基线选择、区域调整、锁版及发布权限仍待确认。 |
+| Planning Tool | 生产部署、主场培训安排及只读用户范围沿用已核记录。 | 继续用普通用户账号核 SSO、可见范围和实际任务权限。BS／CF 独立操作章节、层级图及手册文字问题仍待修订回执；培训通知不等于登录和配置已经验证。 |
+| DSC / o9 | 12 月 15 日 16:14 双语字段表已发出，财务与商品字段分别以相关团队建议为主；Layout 的 K／L／M 为原名、英文、简中。 | Caroline 的商品侧确认、各方签收及系统配置验证仍未取得。继续核 Target WOC 与期末 Turnover、加盟批发范围、黄金净重、拼写及 Wholesale Price 金额含义。AP 当前仍是 data／process／version first，不报成 AI 自动优化。 |
+
+**汇报边界。** 阶段材料复核属于内部审阅，不写成供应商已接受或需求已退回；总体流程口头认可不写成接口、版本和责任正式签认。o9 环境、Finance 排期和 Wing 新增复核的影响分别记录，不笼统归为 Finance delay。
+
+依据为[阶段材料复核 V2](https://chatgpt.com/library?file_id=libfile_fde3_f-e101cec2dc308191a7654a878e424769_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[12 月 15 日双语字段表](https://chatgpt.com/library?file_id=libfile_fde3_f-a99adbfa85e08191adb64b76673912ac_15583dc88e508191963b6ed2390f4d47&account_id=personal)及共享主档 12 月 16 日合并记录。
+
 ## 2026-12-15 下午｜向 Vivian 同步的新增组织与流程变化
 
 | 事项 | 已核实进展 | Vivian 回来后需确认 |
