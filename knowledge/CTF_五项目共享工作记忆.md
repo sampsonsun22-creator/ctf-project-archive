@@ -1,6 +1,28 @@
 # CTF 五项目共享工作记忆
 
-版本：v176 · 2026-12-16。补核 Planning Tool 一期 EUT 用户手册 v1.0 的英文文字及 BS／CF 章节，保留仍需修订的材料缺口。
+版本：v178 · 2026-12-17。补入 AI Sales Forecast 模型框架首轮业务评审、内部复核 V3 及用户修订后的排期和决策称谓。
+
+## 12 月 17 日｜AI Sales Forecast 模型框架首轮评审与 V3 复核
+
+**本次先核业务规则，技术方案另行评审。** 意臣下一版须以 Finance 现行访谈及 Excel 测算方法为基线，逐项列出一期保留、修改、新增和未采用内容，说明原因、影响和待确认人。会上口述约 60%–70% 沿用现行方法，但未给可核对的分母或清单，不能据此认定范围、进度或准确率。
+
+- **模型与输出。** 类别分群、月／周建模、门店拆分、QTY／RSV／ASP 路径、F／R 销售分流、库存结构、蚕食、开关店与情景模拟均须用真实历史数据比较。低销量高波动组合拟先汇总后拆分，仍需检验月周和层级汇总一致性；本次未批准最终算法或验收结果。
+- **阶段材料。** [12 月 17 日内部复核 V3](https://chatgpt.com/library?file_id=libfile_fde3_f-6cf1e1d74500819184c9f017902d92dd_15583dc88e508191963b6ed2390f4d47&account_id=personal)继续跟进 81 条未关闭意见，优先级为高 18、中 59、低 4，取代 V2 的 19／58／4。意臣 12 月 16 日稿已改写第 3 章，第 5、6 章、流程图和四张清单仍沿用前稿。用户需求清单预计 12 月 21 日当周发出，具体日期、反馈期及责任人待确认。
+- **排期与治理修订。** 下一轮评审日期由意臣 PM 提出，会议未确认具体日期。业务授权及与会议讨论不一致的流程事项，具体请 Ren Bo 与军爷确认，不再泛称 Management。Wing onboarding 两场工作稿仍属内部讨论材料，不代表 Wing 已接受分工、需求已签署或费用已批准。
+
+依据为[12 月 17 日模型框架评审转写](https://chatgpt.com/library?file_id=libfile_fde3_f-3844077d897c8191818583ed9cc15fe4_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[会议录音](https://chatgpt.com/library?file_id=libfile_fde3_f-a58bb95e281c8191a01630081f1589bf_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[Wing onboarding 工作稿](https://chatgpt.com/library?file_id=libfile_fde3_f-8b1024cced908191b9a22aa66bc91468_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+前版记录：版本：v177 · 2026-12-17。补入 Planning Tool 一期培训资料的共享盘入口、版本更新方式及访问问题联系人。
+
+## 12 月 17 日｜Planning Tool 一期 EUT 资料以共享盘最新版为准
+
+Dennis Chen 于 11:25 在《Planning Tool Phase 1 - End User Training》邮件中补充了 **User Manual** 共享盘链接，见[当天的邮件截图](https://chatgpt.com/library?file_id=libfile_fde3_f-9633719d7e6081918cec63d1af431afe_15583dc88e508191963b6ed2390f4d47&account_id=personal)。12 月 16 日 Sampson 发出的中英文 v1.0 附件保留为当日发放记录。后续查阅手册和配套资料时，优先查看该文件夹中的最新版本。
+
+- **共享盘访问。** 请参训用户点击 Dennis 原邮件中的 User Manual 链接，确认可以打开共享文件夹。无法访问时联系 Sampson。Planning Tool 的 SSO 登录、Dashboard 或报表权限问题仍需及时同时联系 Sampson 和 Vivian。两项访问需分别检查。
+- **资料更新。** 手册可能随时修订。Dennis 团队还会按需在同一文件夹补充系统维度映射清单（System Dimension Mapping List）等资料。截至本封邮件，清单仍属计划补充项，未确认已上传。
+- **后续起草提醒。** Sampson 指出 12 月 16 日的培训邮件漏写了共享盘安排。今后起草 Planning Tool 培训、Dry Run 材料邮件或 Teams 通知时，核对是否提供可用的共享盘入口、请用户测试访问、注明无权限时的联系人，并说明最新版及后续补充材料的获取位置。只有截图时可指向具体邮件及链接名称，不猜测网址。
+
+前版记录：版本：v176 · 2026-12-16。补核 Planning Tool 一期 EUT 用户手册 v1.0 的英文文字及 BS／CF 章节，保留仍需修订的材料缺口。
 
 ## 12 月 16 日｜Planning Tool 用户手册 v1.0 仍需修订的材料缺口
 

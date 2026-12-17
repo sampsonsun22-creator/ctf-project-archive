@@ -1,5 +1,15 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-17｜AI Sales Forecast 模型框架评审与内部复核 V3
+
+| 已核实进展 | 风险／依赖与下一步 |
+| --- | --- |
+| 已完成首轮模型框架业务评审。下一版需以财务现行 Excel 方法为基线，逐项列出保留、修改、新增及未采用内容，并解释原因、影响和待确认人；意臣口述约 60%–70% 沿用现行方法，没有可核对分母，不能当作范围或进度。 | 先由 Finance 核业务规则，技术方案另行评审。类别分群、月／周建模、门店拆分、QTY／RSV／ASP 路径、F／R 销售分流、蚕食及情景模拟均须以真实数据回测，不能把本次讨论写成算法或验收结论。 |
+| 12 月 17 日内部复核 V3 继续跟进 81 条未关闭意见，优先级更新为高 18、中 59、低 4；意臣 12 月 16 日稿已改写第 3 章，第 5、6 章、流程图及四张清单仍沿用前稿。 | 用户需求清单预计 12 月 21 日当周发出，具体日期、反馈期及责任人待确认。该安排不等于模型第二轮评审日期；下一轮日期由意臣 PM 提出。 |
+| Wing onboarding 拟分两场：先核业务流程及角色，再用同一版 9+3 脱敏样例演示 AI 预测、业务调整、四区核平、拆店、下游对账和版本追溯。 | 业务授权及与讨论不一致的流程事项由 Ren Bo 与军爷确认，不再泛称 Management。两场材料是内部工作稿，不代表 Wing 已接受分工、需求已签署或费用已批准。 |
+
+依据为[12 月 17 日模型框架评审转写](https://chatgpt.com/library?file_id=libfile_fde3_f-3844077d897c8191818583ed9cc15fe4_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[会议录音](https://chatgpt.com/library?file_id=libfile_fde3_f-a58bb95e281c8191a01630081f1589bf_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[内部复核 V3](https://chatgpt.com/library?file_id=libfile_fde3_f-6cf1e1d74500819184c9f017902d92dd_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[Wing onboarding 工作稿](https://chatgpt.com/library?file_id=libfile_fde3_f-8b1024cced908191b9a22aa66bc91468_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
 ## 2026-12-16 晚间｜Planning Tool 培训准备与 SSO 风险更新
 
 | 已核实进展 | 风险／依赖与下一步 |
@@ -28,8 +38,8 @@
 | 事项 | 已核实进展 | Vivian 回来后需确认 |
 | --- | --- | --- |
 | Win 团队加入 | 未来预算及滚测 Topline 拟由 Win／Retail Operations 在前端统筹资源、与区域对齐目标及 Initiatives，Finance 提供数据、财务调整和 P&L 支持。高层流程预计不会整体推翻，但操作角色会变化。 | Anita 确认 Win 代表；项目组安排一至两个小时 immersion session，并在 User Requirement sign-off 前让其复核。更新流程 RACI、输入时间和审批点。 |
-| 排期与责任留痕 | 管理层要求把 o9 环境、Finance 参会限制和新增 Win 复核造成的影响分别记录，不能笼统写成 Finance delay。 | 建立变更及 delay log，记录原因、责任方、决定日期、影响节点和恢复计划；再核 1 月初稿、2 月确认及 8–9 月上线目标。 |
-| 三系统集成 | 关键高层流程图方向获得口头认可；PT 仍按手工过渡及后续自动集成两阶段，颗粒度与版本控制已有初步方向。 | 最终文件由 Vivian／Sampson先审，发现与会议讨论不一致再请管理层确认。Lead time、字段、版本和责任尚未全部签认。 |
+| 排期与责任留痕 | Ren Bo 与军爷要求把 o9 环境、Finance 参会限制和新增 Win 复核造成的影响分别记录，不能笼统写成 Finance delay。 | 建立变更及 delay log，记录原因、责任方、决定日期、影响节点和恢复计划；再核 1 月初稿、2 月确认及 8–9 月上线目标。 |
+| 三系统集成 | 关键高层流程图方向获得口头认可；PT 仍按手工过渡及后续自动集成两阶段，颗粒度与版本控制已有初步方向。 | 最终文件由 Vivian／Sampson先审，发现与会议讨论不一致再请 Ren Bo 与军爷确认。Lead time、字段、版本和责任尚未全部签认。 |
 | DSC／o9 AP | 当前 AP 是把既有 F／R／RU 类和重点系列业务逻辑系统化，先解决 data、process、版本和离线 Excel 问题；暂不是 AI 自动优化推荐。AP 与 AI 门店目标、o9 OTB 双向影响。 | 后续定义如何证明 AP 有效，候选包括覆盖率、人工改动率、售罄／滞销、库存及销售达成；本次未定 KPI 和阈值。 |
 
 依据为[项目对接安排会](https://chatgpt.com/library?file_id=libfile_fde3_f-91937e3213908191bc22f456cfb5856d_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[集成调研与进展评审](https://chatgpt.com/library?file_id=libfile_fde3_f-ddeb4df98b188191ac7aafbf6705cd4a_15583dc88e508191963b6ed2390f4d47&account_id=personal)。以上为已讨论方向和待办，不代表 Win 团队已接受角色、最终流程已签认或 AP KPI 已批准。
