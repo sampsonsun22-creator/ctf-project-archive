@@ -1,6 +1,18 @@
 # CTF 五项目共享工作记忆
 
-版本：v180 · 2026-12-17。同日下午 AI Sales Forecast 需求研讨会录像补充。
+版本：v181 · 2026-12-17。补入给 Vivian 的下周三项目 Teams 高层同步口径及用户删改要求。
+
+## 12 月 17 日傍晚｜给 Vivian 的下周三项目 Teams 同步口径
+
+本次只保留管理层需要看到的关键动作，具体业务背景和会议细节继续留在项目记忆，不全部搬入 Teams 消息。
+
+- **AI Sales Forecast。** 下周一先向 Anita 提交 Weekly Interim Report；考虑 Ivy 下周休假，详细汇报并入 12 月 29 日下次周会。同步跟进意臣首版 User Requirement List。给 Vivian 的本轮 Teams 摘要不加入“协调财务内部讨论 Wholesale Revenue 预测逻辑及 AI SF／PT 分工”，但项目事实仍按下午会议记录保留。
+- **Planning Tool。** 重点是 12 月 18 日 EUT 和下周 Dry Run。Sampson 已建议 Dennis 建立 tracking list，集中记录和跟进 Dry Run 期间发现的问题。Teams 摘要不写 Aaron 验证数据调整／重提／合并及操作耗时，也不延伸评估对 2027 年 1 月 FY28 正式预算提交的潜在影响。
+- **DSC – MFP & OTB。** 上周已协助 Elsie 与 o9 及相关业务团队完成中英文字段命名的最终确认。后续状态仍须以清稿、系统配置及实际签收回执为准。
+
+该删改只约束本轮面向 Vivian 的高层 Teams 表述，不删除原会议事实、技术待办或历史来源。
+
+前版记录：版本：v180 · 2026-12-17。同日下午 AI Sales Forecast 需求研讨会录像补充。
 
 ## 12 月 17 日下午｜录像复核
 
