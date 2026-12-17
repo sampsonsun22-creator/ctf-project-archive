@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "edition": "project-excerpts",
+  "snapshotDate": "2026-12-16",
+  "files": [
+    {
+      "libraryFileId": "libfile_fde3_f-8f57b2edf9948191b4d426cbb648d36f_15583dc88e508191963b6ed2390f4d47",
+      "sourcePath": "/01 AI Sales Forecasting/Sampson_CTF_Conversations_20261216_v171.md",
+      "version": "0",
+      "sourceBytes": 294430,
+      "sourceSha256": "1f5e83d89b0d58a6ac33303196bb90f64939ff2ce35fe63d1daea383b81169b9",
+      "gitPath": "knowledge/history/2026-12-16/project-conversations.md",
+      "gitBlob": "fd847252c02a72224ac6ce58484737050a96adfa",
+      "bytes": 113766,
+      "sha256": "26010f233f0eb65bf606c550666b1c1a0c536b01d381731f94608752ade3c839",
+      "edition": "project-excerpts"
+    },
+    {
+      "libraryFileId": "libfile_fde3_f-f969b7bfd25881919b1641c8ad7ca580_15583dc88e508191963b6ed2390f4d47",
+      "sourcePath": "/01 AI Sales Forecasting/CTF_All_Projects_Master_Memory_2026-12-16.md",
+      "version": "0",
+      "sourceBytes": 38079,
+      "sourceSha256": "d80e7e9a880f34ec2b2f3aa06b35cb59f2a636a40c64110f15401b3983864204",
+      "gitPath": "knowledge/history/2026-12-16/review-and-decisions.md",
+      "gitBlob": "f1c6a0e58a1d923bf4e9b31f0e17a7764a7c2ca6",
+      "bytes": 23607,
+      "sha256": "dff6eb9f967cfae74df3928a320ac1cc7cb2b119be830af1201641fdbb992901",
+      "edition": "project-excerpts"
+    },
+    {
+      "libraryFileId": "libfile_fde3_f-ce215056bc8c8191838cd35b844c9307_15583dc88e508191963b6ed2390f4d47",
+      "sourcePath": "/01 AI Sales Forecasting/ctf_all_projects_master_memory_2026_12_16.md",
+      "version": "0",
+      "sourceBytes": 40534,
+      "sourceSha256": "920c922a9675929ca880f1f3bb1a033f6db6bf302c333df385770690096e9a25",
+      "gitPath": "knowledge/history/2026-12-16/cross-project-notes.md",
+      "gitBlob": "0687c7d77f44039817931dba40f19d50089067f9",
+      "bytes": 18592,
+      "sha256": "1d84ea08eb8ccf42e8c40d41f3cf3a2c3f02e205aab7c684c0d0f1507dc3422a",
+      "edition": "project-excerpts"
+    }
+  ]
+}

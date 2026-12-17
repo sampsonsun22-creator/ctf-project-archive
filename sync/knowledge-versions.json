@@ -3,10 +3,10 @@
     {
       "libraryFileId": "libfile_fde3_f-8bde9ec599048191ad397ecbcb733c32_15583dc88e508191963b6ed2390f4d47",
       "sourcePath": "/01 AI Sales Forecasting/AI_Sales_Forecast_Blueprint_Working_Memory.md",
-      "version": "26",
+      "version": "28",
       "gitPath": "knowledge/projects/01 AI Sales Forecasting/AI_Sales_Forecast_Blueprint_Working_Memory.md",
-      "gitBlob": "67574af33c4c601ebacc4abfd091a727a8de2fab",
-      "bytes": 70920
+      "gitBlob": "9182e135e9d5823130f2285f3873c2807e954097",
+      "bytes": 78680
     },
     {
       "libraryFileId": "libfile_fde3_f-5951dc1e5c388191be6dcee10749b6f0_15583dc88e508191963b6ed2390f4d47",
@@ -51,18 +51,18 @@
     {
       "libraryFileId": "libfile_fde3_f-e8e0f2fe9acc8191ac74e8f159b7c027_15583dc88e508191963b6ed2390f4d47",
       "sourcePath": "/05 Catch up with Vivian/CTF_Weekly_Report_Working_Memory.md",
-      "version": "33",
+      "version": "34",
       "gitPath": "knowledge/projects/05 Catch up with Vivian/CTF_Weekly_Report_Working_Memory.md",
-      "gitBlob": "9eeaeea57a85460c36d900ed591ec35a8a76cc47",
-      "bytes": 82910
+      "gitBlob": "97dffb83ef73e4d58703ec13523cb712876560ee",
+      "bytes": 84712
     },
     {
       "libraryFileId": "libfile_fde3_f-4feb1ed9ec848191a90509691f99d7af_15583dc88e508191963b6ed2390f4d47",
       "sourcePath": "/CTF_五项目共享工作记忆.md",
-      "version": "185",
+      "version": "187",
       "gitPath": "knowledge/CTF_五项目共享工作记忆.md",
-      "gitBlob": "93c821f8ffb8f273c9032723862198d355e8645a",
-      "bytes": 1315071
+      "gitBlob": "09b52202113a93144855cefe05993661e1e92003",
+      "bytes": 1319133
     },
     {
       "libraryFileId": "libfile_fde3_f-8f8223c3397c8191b79d3f9bf7df6784_15583dc88e508191963b6ed2390f4d47",
@@ -103,6 +103,22 @@
       "gitPath": "knowledge/projects/SBUX For AI SF/需求澄清补充_20260702_状态识别与GlobalID.md",
       "gitBlob": "8e3425c7d8bd61f19cfb342aae11052015c739cc",
       "bytes": 2230
+    },
+    {
+      "libraryFileId": "libfile_fde3_f-1badeb7be9c88191bf30384d4a695d7f_15583dc88e508191963b6ed2390f4d47",
+      "sourcePath": "/01 AI Sales Forecasting/Sampson_CTF_Master_20261216_v171.md",
+      "version": "0",
+      "gitPath": "knowledge/projects/01 AI Sales Forecasting/Sampson_CTF_Master_20261216_v171.md",
+      "gitBlob": "3bc2111f9101dcd7b34b087ee108eb93ea921985",
+      "bytes": 34941
+    },
+    {
+      "libraryFileId": "libfile_fde3_f-34fcc45725f88191800b6c9caf8ab9a9_15583dc88e508191963b6ed2390f4d47",
+      "sourcePath": "/01 AI Sales Forecasting/00_START_HERE_LLM_INGESTION_GUIDE.md",
+      "version": "0",
+      "gitPath": "knowledge/projects/01 AI Sales Forecasting/00_START_HERE_LLM_INGESTION_GUIDE.md",
+      "gitBlob": "06a07ab7f997387543196acc10092c55870928ca",
+      "bytes": 5677
     }
   ]
 }
