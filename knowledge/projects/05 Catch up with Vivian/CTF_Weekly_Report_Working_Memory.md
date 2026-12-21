@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-21 下午｜Planning Tool Dry Run 用户问题与提交控制
+
+| Vivian 需要记录的问题 | 现场核实情况 | 责任与下一步 |
+| --- | --- | --- |
+| Turnover 公式与 YTD 期间 | Inventory 和 Product COGS 已上载，Turnover 最初不显示；Novus 调整后可显示但仍与用户计算不完全一致。3 月 31 日有约一天差异；部分 10／11 月才开售的新品类，YTD 疑似仍从 4 月起算。 | Dennis 与 Fiona／Novus 确认 COGS 取数层级、日／月转换及首次开售期间。未取得定稿前不报成公式已修复。 |
+| QTY、Inventory per Store 与层级显示 | 用户只上载金额，Product COGS 却出现 QTY；Inventory per Store 为空。部分库存须选全上层层级后才汇总显示。 | Fiona／Novus 查后台科目与公式，并在操作指引标明必选父层。 |
+| 版本、重传与抵销 | 上载到错误版本后，预期 Dashboard 不显示。模型表有增行、替换可编辑行、更新并新增等模式；普通表可直接粘贴保存或整表重传。HJ／HOF 包在 Wholesale 总额时，须用负数 Elim 避免重复汇总。 | 正式填报前再用样例验证版本、增量／全量重传及 Elim 汇总结果。 |
+| 权限与历史实绩 | Winnie、Su Yi、HOF／HJ 及国际用户出现访问或可见性差异。已载 FY26 Actuals 仍需与 FP&A 源数比对。 | Fiona／Novus 对照 Dennis 配置逐人验权。Sampson 提供原邮件／范围，Novus 导出 P&L、Inventory／OTB、Cash Flow 和 Balance Sheet Actuals 供核对。 |
+| 提交完成判定与截止锁定 | 系统暂不能稳定判断市场是否已完成提交，上载时间也不是最终确认。 | FY28 另维护离线提交日历，要求责任人明确回复完成；截止后由管理员锁定／设只读，特殊更改才限时解锁。 |
+
+依据为 12 月 21 日 15:13–18:10 的系统测试问题排查协调会纪要与录音，并与共享主档 v192 及当日 8+4 映射记录去重。原纪要和录音只作核对依据，不计作已公开备份；现场调整不等于问题已关闭。
+
 ## 2026-12-21｜AI Sales Forecast 周会与三方集成跟进
 
 | Vivian 需要掌握的事项 | 已确认的进展 | 风险／依赖与下一步 |
