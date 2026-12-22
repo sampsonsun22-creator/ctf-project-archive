@@ -1,6 +1,51 @@
 # CTF 五项目共享工作记忆
 
-版本：v187 · 2026-12-22。补入 Planning Tool 门店统计异常排查，明确 closure 符号、FY27 opening 缺口、跨市场核查及当日上传安排。
+版本：v189 · 2026-12-22。补记下午形成的 Dry Run 中英文进度表及 FY26 Mar-25 门店类型映射，标明状态表和门店数口径仍须统一。
+
+## 12 月 22 日下午｜Dry Run 进度表与 Mar-25 门店数口径
+
+### 进度表应保留一个权威状态源
+
+- [中文版进度表 v1](https://chatgpt.com/library?file_id=libfile_fde3_f-135ab86178c0819187a97890c1d06f2a_15583dc88e508191963b6ed2390f4d47&account_id=personal)和[英文版进度表 v0](https://chatgpt.com/library?file_id=libfile_fde3_f-c7e010d609648191bca7fe3cec6077fe_15583dc88e508191963b6ed2390f4d47&account_id=personal)均覆盖 12 位责任人及同一组 Workstream，并附 DR-01 至 DR-06。
+- 中文版的 All uploaded?、All checked? 当前均为空；英文版仅 Rita Zhang 的两栏写为 Yes，其余为空。两个文件不能同时作为实时状态源。需先确认以哪个文件为主，合并 Rita 的状态及后续更新，避免中英文分别维护后产生不同完成结论。
+- 只有全部上传且与底稿复核无误后，两栏才可同时选 Yes。DR-01 至 DR-06 仍未关闭，Rita 的完成状态也不能推导其他模块或门店数口径已经核准。
+
+### 2025 年 3 月门店数新增核对依据
+
+[按门店类型整理的最新工作簿](https://chatgpt.com/library?file_id=libfile_fde3_f-fb817348b03081918416bd188003553f_15583dc88e508191963b6ed2390f4d47&account_id=personal)列示：
+
+| 范围 | Mar-25 总数 | Self-operated | Franchise (Wholesale) | Franchise (Consignment) | 加总检查 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Total new | 6,644 | 1,854 | 2,621 | 2,169 | 1,854 + 2,621 + 2,169 = 6,644 |
+| Retail new | 6,498 | 1,745 | 2,624 | 2,129 | 1,745 + 2,624 + 2,129 = 6,498 |
+
+**口径边界。** 以上是 Mar-25 工作簿中的 Total new 和 Retail new 两个层级，不等同于上午会议用 4 月期末、开店和关店临时倒推的 6,487，也不等同于 Mar-26 清理重复后的 5,689。交给 Fiona 录入前，须确认目标是 FY26 Mar-25 Total 还是 Retail、对应系统层级及与 Apr-25 opening 的衔接；未取得确认前，不以任一数字替代另一口径。
+
+前版记录：版本：v188 · 2026-12-22。补入 Planning Tool 8+4 Dry Run 第二天的排查进展、Vivian 交给 Sampson 的四项工作及 12 月 23 日早会安排。
+
+## 12 月 22 日｜Planning Tool 8+4 Dry Run 进度、用户复核及数据交接
+
+依据 10:07–13:06 的[系统上线前问题排查协调会逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-560745d21a5c8191974c902082e0aba1_15583dc88e508191963b6ed2390f4d47&account_id=personal)和[原始录音](https://chatgpt.com/library?file_id=libfile_fde3_f-7b19cfb5bab08191974dc437b3deb0da_15583dc88e508191963b6ed2390f4d47&account_id=personal)。已核听点名交办、进度选项、模板交接、门店数和关单等关键片段。时间均为录音相对位置。
+
+### Vivian 交给 Sampson 的工作
+
+| 事项 | 具体动作与完成条件 | 录音位置 |
+| --- | --- | --- |
+| 收集进度 | Sampson 提议 12 月 22 日下午在群内收集。Vivian 建议在已分享的 Issue Log 加一个进度页，行列出用户，列覆盖所有要提交的 Tab，包括 Store Count、Store Concept、Topline、Collection、P&L、CAPEX、Inventory 等。每人逐项选 Not yet started、Work in progress 或 Completed and checked。只有已上传并核对数字才选最后一项，方便 Aaron 判断可复核范围。FY28 可沿用。 | 02:44:21–02:47:28 |
+| 更新 Issue Log，跟进用户确认 | 表已发到 Teams 群。状态旁加备注或跟进行动，写明谁做了什么、还在等谁。先找 Winnie Wong 复测 003 国际市场的上传层级问题。Fiona 判断可能已处理，仍须由提问人验证并同意，再由用户或项目组更新状态并关闭。明确不加 Impact to Go Live 栏。 | 02:48:10–02:50:33、02:51:35–02:53:24 |
+| 收齐最终上传模板 | 通知用户核对 FY27 8+4 全年数据后，将实际上传且核对无误的最终 Upload Template 放到 Teams 群共享文件夹。汇齐后交 Dennis／Novus，下周由其提取前 8 个月实际数，转入 Actual scenario，用户无需再录一遍。后续形成 9+3 时补入 12 月实际数，沿用 8+4 中最后 3 个月的预测。 | 02:38:23–02:41:04 |
+| 补 FY26 期初门店数 | Sampson 整理 2025 年 3 月期末门店数，核对底稿后交 Fiona，由她录入 Actual，再核对是否带到 2025 年 4 月期初。Vivian 会上用 4 月期末 6,407 家加关店 93 家、减新开 13 家，倒推期初 6,487 家。此为倒推值，未确认交付或补录。 | 02:21:36–02:21:51、02:28:09–02:31:51、02:54:03–02:54:19 |
+
+**12 月 23 日（周三）早会。** Sampson 和 Vivian、Aaron、用户一起过各页签进度与未结问题，分清哪些已核对、哪些待复测、哪些仍待处理。Vivian 表示当天下午来不及逐条跟进的可在早会核实，未限定当天全部关闭（02:49:07–02:49:37、02:53:24–02:53:49）。
+
+### 本次已厘清及仍需跟进的事项
+
+- **两个财年的门店数分开看。** 2026 年 3 月因 CN Retail Only 与区域数据重复，清理后 Sampson 现场核对期末总数为 5,689 家，衔接 FY27 期初。Actual 期末数可直接录入，因此这次核对不能证明 FY26 期初已补齐。2025 年 3 月仍需按上述分工处理。更早月份的区域明细及其他 FY26 指标未确认全部核平（01:39:56、02:27:10–02:28:41、02:42:05–02:43:45）。
+- **Group Elim。** Vivian 最初请 Sampson 确认抵销范围并引导 Aaron 查 Level Mapping。随后她已发截图并直接说明，能区分来源的放 Group Elim CN 或 HK，无法归属的放 Others。Aaron 表示清楚，可按已答复跟踪，实际上传及核数由 Aaron 跟进（02:16:09–02:17:51、02:25:52、02:36:14–02:38:00、02:50:33–02:50:57、02:53:07–02:53:22）。
+- **CAPEX。** 金科反馈三列 Override 导入成功但 CAPEX 和 OPEX 未汇总。金科负责截图并登记，Fiona 与 Dennis 核查明细和报表显示。新店临时编号、缺少的维度值需另行确认统一规则，先用已有编码测试（01:01:38–01:03:29、02:32:02–02:36:09、02:54:19–02:54:55）。
+- **其余问题。** CN NOP 各分项核对后，汇总显示仍与底稿有差异，已请提出人登记，原因待查（00:47:16–00:52:07）。沈娜的周转计算仍待 Dennis 回来核对（00:01:34–00:02:20、00:33:20）。尚未取得 Zoe 完整文件复测通过的确认。
+
+前版记录：版本：v187 · 2026-12-22。补入 Planning Tool 门店统计异常排查，明确 closure 符号、FY27 opening 缺口、跨市场核查及当日上传安排。
 
 ## 12 月 22 日｜Planning Tool 门店统计异常与当日动作
 

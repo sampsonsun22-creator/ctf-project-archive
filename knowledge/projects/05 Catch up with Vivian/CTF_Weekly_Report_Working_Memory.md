@@ -1,5 +1,16 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-22 下午｜Dry Run 进度源与 Mar-25 门店数待确认
+
+| Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
+| --- | --- | --- |
+| 中英文进度表 | 两份表覆盖相同 12 位责任人和 DR-01 至 DR-06。中文版 v1 的上传／复核状态均为空；英文版 v0 仅 Rita 两栏为 Yes，其余为空。 | 指定一个权威文件，合并 Rita 状态后只在该文件维护；未合并前不把英文版单一 Yes 扩展成整体完成。 |
+| Mar-25 Total 门店数 | 最新 ByType 工作簿的 Total new 为 6,644：Self-operated 1,854、Franchise (Wholesale) 2,621、Franchise (Consignment) 2,169，加总一致。 | 确认这是否为交 Fiona 录入的 FY26 Mar-25 Total 口径及系统层级。 |
+| Mar-25 Retail 门店数 | 同一工作簿的 Retail new 为 6,498：1,745、2,624、2,129，加总一致。 | 不与 Total 6,644 混用；说明 146 家差额的范围，并确认 Apr-25 opening 的衔接。 |
+| 与会议倒推值的差异 | 上午会议临时用 4 月期末、opening 和 closure 倒推 6,487；它与最新工作簿的 Total 6,644、Retail 6,498 都不同，也不是 Mar-26 的 5,689。 | 12 月 23 日早会确认期间、范围、层级和最终上传值；确认前保留三组数字及来源，不直接覆盖。 |
+
+以上依据为 12 月 22 日下午的中英文 Dry Run 进度表和 FY26_All_Sheets_New_Mapping_PL_Mar25_ByType.xlsx，并与共享主档 v188 去重。工作簿只作核对依据，不计作已公开备份；状态为 Yes 也不能替代问题关闭及底稿签认。
+
 ## 2026-12-22｜Planning Tool 门店统计异常与当日跟进
 
 | Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
