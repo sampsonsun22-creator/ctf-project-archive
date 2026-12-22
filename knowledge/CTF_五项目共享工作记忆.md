@@ -1,6 +1,23 @@
 # CTF 五项目共享工作记忆
 
-版本：v186 · 2026-12-21。补入 Planning Tool 一期 8+4 Dry Run 首日答疑，记录 Vivian 点名要求跟进的库存周转差异、追加问题和上传权限核查。
+版本：v187 · 2026-12-22。补入 Planning Tool 门店统计异常排查，明确 closure 符号、FY27 opening 缺口、跨市场核查及当日上传安排。
+
+## 12 月 22 日｜Planning Tool 门店统计异常与当日动作
+
+依据 09:40–09:55 的[系统数据异常排查协调会议智能纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-37c0483b3b4c8191b964a39696713a6f_15583dc88e508191963b6ed2390f4d47&account_id=personal)。会议将门店数异常分为输入符号和期初数据两类，尚不能写成已经修复。
+
+| 已核实事项 | 当前判断 | 责任与下一步 |
+| --- | --- | --- |
+| Closure／Business Mode Change 符号 | 关店及关店相关的经营模式变更应填正数；本轮出现负数输入，导致计算逻辑及门店总数异常。 | Rita 将相关关店数据统一改为正数，再检查修正后是否仍有公式或逻辑问题。完成须以报表复核为准。 |
+| FY27 opening 与 ending | FY27 opening 数据尚未载入，导致 ending store count 无法正确计算，并出现 store concept 不一致。 | Fiona 当日载入 FY27 opening，并回查此前称已上传的期初数据。载入动作不等于期初、期末和概念维度已经核平。 |
+| 市场范围 | 当前发现不能只按中国市场处理；香港和国际市场也要检查是否存在相同的 closure 负数输入。 | 按市场逐一复核 closure／模式变更符号及门店汇总，保留复测结果。 |
+| 当日支持与上传节奏 | Fiona 次日将没有 Norbert 团队支持，因此会议要求用户尽量在当日提前上传；CAPEX／Capbox 等资料可按已准备部分分批上传，不必等整份底稿完成。 | 在工作群同步 closure 正数规则，联系用户确认上传进度；分批上传用于尽早暴露问题，不能据上传时间判定提交完成。 |
+
+**问题跟踪衔接。** [12 月 21 日 Dry Run 问题清单](https://chatgpt.com/library?file_id=libfile_fde3_f-83a8537257c0819196462e93e65b6432_15583dc88e508191963b6ed2390f4d47&account_id=personal)目前保留 DR-01 至 DR-06，覆盖周转差异、QTY、Inventory per Store 及香港／国际上传权限，均未标为已解决。12 月 22 日的门店数、closure 符号和 FY27 opening 应作为新增问题继续登记，不覆盖前六项；本轮未取得清单已追加的回执。
+
+**证据边界。** 智能纪要部分内容由系统生成，且会议记录的是排查结论与行动安排。未取得修正后报表、跨市场复测、opening 载入回执或用户完成确认前，不把上述事项记为关闭。
+
+前版记录：版本：v186 · 2026-12-21。补入 Planning Tool 一期 8+4 Dry Run 首日答疑，记录 Vivian 点名要求跟进的库存周转差异、追加问题和上传权限核查。
 
 ## 12 月 21 日｜Planning Tool 8+4 Dry Run 用户问题排查
 
