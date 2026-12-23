@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-23 下午｜P&L 与 CFO Scorecard 试跑安排
+
+| Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
+| --- | --- | --- |
+| 管理报表与 Parallel Run 判断 | Karen 需要详细 P&L 和精简 CFO Scorecard 两份 Excel。12 月 28 日拟由 Aaron 试用系统数据完成集团合并、核数及报表，再按差异、耗时和可操作性讨论是否保留并行流程；目前尚未决定取消或启动 Parallel Run。 | Aaron 试用并反馈；Vivian 下周向 Ivy 汇报。结论须以试用结果及后续决定为准。 |
+| 源报表下载 | Channel 文件可下载；另一份现场报错，会上称超过约 300 万个单元格。Aaron 希望保留全部明细，Frank 建议按 Entity 拆分；没有同意删除零值行，也未确认拆分已实施。 | Sampson 跟 Dennis／Novus 确认拆分方案。Aaron 将报错截图发 Dennis、Fiona、Issac，并抄送 Vivian、Sampson、Frank、Andy。 |
+| 集团核数与版式 | Aaron 先填已有 NOP 至 NP、检查 Dashboard 并修正 HQ，再汇总 CN、HKM、International、SCM、Group Consolidation 和 Group HQ 的核数。Frank 先做一个 Level 的详细 P&L 样本；资产负债表及现金流留待下周。 | 目标为本周出样、12 月 28 日试用。Aaron 会上承诺 12 月 23 日 18:00 前反馈，但本轮尚未见回执。 |
+| 内地 P&L 差异 | 人民币百万元口径下，Revenue 系统数比底稿高约 1.84，即约 184 万元；COGS、SG&A 亦有差异，NGP 初看一致。现有 FY26 Actual 交叉检查工作簿还标出 Retail Backoffice (CN)／Backoffice (CN) 的 COGS 应为零，以及 Normalised Operating Profit 不正确；这些是待核提示，不是修正完成证明。 | Aaron 与金欣并排核系统与底稿；Sampson 继续跟进完整源报表。舍入、税项及根因均未证实。 |
+| HOF／HJ 抵销 | 市场已含的 HJ、HOF 销售在品牌层单列，并在对应 Elim 录等额负数；未重复计入的独立成本中心费用不能照搬销售抵销。 | Winnie、Aaron 核实 HJ 费用是否已计入市场；HOF APAC／International 归属及 FY28 扩展规则继续确认。 |
+
+依据为 [12 月 23 日 P&L 与 CFO Scorecard 会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-ab3379f497748191a15be0684d6067b2_15583dc88e508191963b6ed2390f4d47&account_id=personal)、原始录音及 [FY26 Actual P&L 交叉检查工作簿](https://chatgpt.com/library?file_id=libfile_fde3_f-bb3e6001e1748191b5894253f3820e64_15583dc88e508191963b6ed2390f4d47&account_id=personal)，并与共享主档 v193 去重。录音和工作簿仅作核对依据，不计作已公开备份；未见修正后报表、下载方案落地或用户签认的事项继续列为待办。
+
 ## 2026-12-23｜Dry Run 用户问题与 AI SF 准确率下一步
 
 | Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
