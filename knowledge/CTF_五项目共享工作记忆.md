@@ -1,6 +1,50 @@
 # CTF 五项目共享工作记忆
 
-版本：v193 · 2026-12-23。补入 Planning Tool 8+4 演练的 P&L 与 CFO Scorecard 安排、下载问题、合并核数及品牌抵销规则。
+版本：v196 · 2026-12-24。补入 Planning Tool CAPEX Dry Run 的增量主数据处理、模板缺项及待 Dennis 复核事项。
+
+## 12 月 24 日上午｜Planning Tool CAPEX Dry Run 主数据补齐
+
+依据 09:58–10:39 的 [CAPEX Dry Run 数据导入协调会逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-cdfafe7623dc819184ad8f1f82325b97_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[非分店缺失资料工作簿](https://chatgpt.com/library?file_id=libfile_fde3_f-59fccc90aaa88191b9bee4bcc45b20b9_15583dc88e508191963b6ed2390f4d47&account_id=personal)。本次为 Dry Run 的增量资料补齐和问题收敛，不代表正式主数据接口或全部字段设计已经定案。
+
+### 本轮先处理的主数据
+
+- **成本中心先保持同一来源口径。** 之前版本取自 ES，本轮增量也先沿用 ES，避免新旧批次的父级口径不一致。ES 的区域父级可能滞后于门店实际调区，能否在后续自动更新时改取 ICS，留待 Planning Tool Phase 2 数据集成设计确认。Go-live 后预计会持续发生增量，需与 Vivian、Dennis 再定主动通知、定期抽取或定期匹配的维护机制（08:40–13:34）。
+- **门店 CAPEX 的 Cost Center。** 加盟店没有对应成本中心，金科先从清单剔除加盟店，仅保留需要预算处理的直营店。表内以“新一／新二”等临时名称记录、但尚无正式映射规则的项目暂不导入；这部分能否在 12 月 28 日前处理取决于 Dennis 返回后的 workaround（05:12–08:40）。
+- **Parent 与去重。** 蔡坤先提供当前全量 ES 抽取并匹配 Parent，金科再做加盟店剔除。清单须按编码去重，不能因同一后勤部门承担不同工程而重复创建相同编码（13:34–19:16）。
+- **Store ID。** 上传模板需要门店编码，Dashboard 目前只展示 Store Name。门店工程还包含由后勤部门承担、但需要覆盖的项目。是否在前台同时显示 ID 与名称是待讨论需求；本轮先确保编码和名称的导入位置无误（14:15–19:16）。
+- **非分店项目。** IT、Office、PSC 仍有 Project Code、Project Type 及对应名称的增量缺项。工作簿分别保留原清单与去重／筛选后的 “(2)” 页签，部分 Project Code 仍为跨工作簿 VLOOKUP 公式，交 Novus 前需转成可核对的实际值并检查空项（25:08–28:29）。
+
+### 先登记、待 Dennis／项目组判断的三项
+
+1. **CAPEX Type** 是否需要新增更细分类；
+2. **Store Concept** 是否保留整改、转营、维修等业务细分，还是归入现有四类标准；
+3. **Store Nature** 在基础资料及前台已有，但上传模板缺少可填字段。
+
+以上三项先拆开写入 Dry Run Issue Log，由 Dennis 返回后逐项判断是缺失资料、模板缺陷还是新增需求。Store Concept 的细分类影响后续追踪及计算，但尚未获准扩展；不能把本次讨论写成配置已变更。优先级仍是完成 Cost Center、Store ID 与非分店 Project／Project Type 的可导入增量（19:20–31:39）。
+
+前版记录：版本：v195 · 2026-12-24。核听 12 月 23 日准确率协调会，补充 Sampson 待办、数据依赖及模板差异。
+
+## 12 月 23 日傍晚｜同一场会议的原声补充
+
+12 月 24 日补充的[智能纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-8c41a66320b48191aa4435d86e75bbed_15583dc88e508191963b6ed2390f4d47&account_id=personal)与前一份逐字稿去除排版空白后内容一致。已抽听[12 月 23 日会议原声](https://chatgpt.com/library?file_id=libfile_fde3_f-717372e6bf748191bbbdb02e073034c9_15583dc88e508191963b6ed2390f4d47&account_id=personal)的关键段落，以下时间均按这段约 59 分 22 秒的录音。
+
+- **Sampson 跟进三方接口和滚测时序。** Vivian 要求把三方输入、输出、格式、颗粒度及尚未回复的项目写进同一份清单，请意臣、Novus、o9 再确认。流程及各步耗时先内部审阅，拟节后发初稿，意臣如需估算资源可提前看草稿。涉及 Wing 的角色、审批和用时先标待确认。（48:31–50:09、52:46–54:45）
+- **Wing 参与期间照常推进。** Anita 先与 Wing 谈内部协作，意臣照常提交阶段材料，由 Sampson 转交需零售运营审核的部分。门店目标分配、业务输入字段及粒度需核实。超出范围的内容通过邮件记录。（50:12–52:42、55:19–57:04）
+- **下次与 Ivy 核对。** Sampson 拟于 12 月 29 日确认自然月、自然周和 DSC 零售财周的衔接。意臣提前与新红、Sampson 选定周会主题，说明业务背景、要展示的成果、待决事项及确认人。（24:09–24:50、42:03–45:38）
+- **首轮回测尚有数据依赖。** 会上意臣说明尚未收到完整三年数据。CTF 要求蓝图定稿前回填模板，如有缺口联系新红及 ICC 团队。下方同店 RSV 评分方式经核对保持不变，95% 仍为财务建议目标。模板远期加总的截止月需统一，计算示例写第 16 月，KPI 表和会上说明写第 12 月。（25:01–26:21、30:58–31:46、37:47–40:48）
+
+前版记录：版本：v194 · 2026-12-23。补入同店 RSV 回测口径、蓝图定稿前交付要求和三方集成待办。
+
+## 12 月 23 日傍晚｜AI Sales Forecast 回测要求及系统衔接
+
+依据[12 月 23 日会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-360576852ff881919bbd2823a5b20d98_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[准确率计算方式及 KPI 回测模板](https://chatgpt.com/library?file_id=libfile_fde3_f-dc29c4c8de70819180c3bb396209ecab_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[会后中英文讨论稿](https://chatgpt.com/library?file_id=libfile_fde3_f-e75623d79f0c819190565c70643b3511_15583dc88e508191963b6ed2390f4d47&account_id=personal)。同店口径采用会中 25:01–26:21 的澄清，下方早前版本保留作历史记录。
+
+- **同店 RSV。** 按 SSSG 资格选店。每月以全国同一批同店的预测、实际 RSV 两项总额计算该月准确率，再取预测期前三个月单月准确率的算术平均值。模板按过去 12 个预测起点的结果取第 25 百分位数。Finance 提出的 95% 仍待回测后确认。原 SOW 全国 92%、门店 85% 的最低要求不变。此前讨论的四个月逐月达标方案不再沿用。
+- **蓝图定稿前。** 请 Yichen 按附件模板各适用维度填报并返回回测结果，双方据此确认准确率考核标准。数据支持联系 ICC 的 Xin Hong。评估使用人工调整前、含主要业务因素的 AI Trendline，分别检查 RSV、Qty 和 ASP。模板所列维度用于回测，新增考核标准尚待确认。盲测样本与期间由 CTF 内部另定。
+- **Planning Tool 与 DSC。** 一期无集成。若 AI SF UAT 时二期已启动，争取优先做数据集成。Sampson 整理三方输入输出、格式及颗粒度，请三家供应商再确认。ICC 提出可能由 AI SF 经 HIP 拉取销售调整，方案待核。财务按自然月与 PT 对齐，向 DSC 提供时再转零售财周，周月衔接待 Ivy 确认。
+- **业务角色与进度。** Anita 先与 Wing 对齐目标输入和分工，角色、审批及时间表仍待复核。Sampson 先整理流程和 lead time 草案。面向 Ivy、Anita 的周会先与 Sampson 和新红确认议题、业务背景及待决策事项。
+
+前版记录：版本：v193 · 2026-12-23。补入 Planning Tool 8+4 演练的 P&L 与 CFO Scorecard 安排、下载问题、合并核数及品牌抵销规则。
 
 ## 12 月 23 日下午｜Planning Tool 管理报表与集团合并
 

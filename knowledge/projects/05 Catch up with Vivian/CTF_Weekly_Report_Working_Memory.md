@@ -1,5 +1,17 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-24｜CAPEX Dry Run 主数据缺项及临时处理
+
+| Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
+| --- | --- | --- |
+| Cost Center 增量 | 本轮先沿用 ES，与此前导入保持同一口径；ES 的区域 Parent 可能滞后于实际调区。加盟店没有成本中心，先从门店 CAPEX 清单剔除，仅处理直营店。 | 蔡坤抽取全量 ES 并匹配 Parent，金科再剔除加盟店；按编码去重后交 Sampson／Novus。Phase 2 再确认 ES 或 ICS 作为未来来源。 |
+| Store ID 展示 | 上传模板需要门店编码，Dashboard 只展示名称；部分工程由后勤部门承担，也须纳入门店工程范围。 | 本轮先保证编码导入正确。待 Dennis 返回后判断前台是否需要同时显示 ID 与名称，并登记为待评估需求。 |
+| 模板与分类缺项 | Store Nature 在基础资料和前台存在，但上传模板没有字段；更细的 CAPEX Type、Store Concept 是否扩展尚未决定。“新一／新二”等临时名称没有正式规则，暂不导入。 | 三项拆开写入 Dry Run Issue Log，由 Dennis／项目组判断属于缺失资料、模板缺陷或新增需求；不在确认前改系统标准。 |
+| 非分店项目 | IT、Office、PSC 有 Project Code、Project Type 及名称增量缺项。工作簿中部分编码仍为跨文件 VLOOKUP 公式，不宜直接当成已完成主数据。 | 转成可核对实际值，检查空项、重复及代码—名称关系后，再交 Novus 导入。 |
+| Go-live 后维护 | CAPEX 主数据增量预计在正式上线后仍会持续发生，当前依赖人工抽取、匹配及再导入。 | 与 Vivian、Dennis 确定临时维护节奏：主动通知、定期抽取或定期匹配；待 Phase 2 接口落地后再切换自动来源。 |
+
+依据为 [12 月 24 日 CAPEX Dry Run 数据导入协调会](https://chatgpt.com/library?file_id=libfile_fde3_f-cdfafe7623dc819184ad8f1f82325b97_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[非分店缺失资料工作簿](https://chatgpt.com/library?file_id=libfile_fde3_f-59fccc90aaa88191b9bee4bcc45b20b9_15583dc88e508191963b6ed2390f4d47&account_id=personal)。会议和工作簿仅作核对依据，不计作公开备份；未见 Novus 导入回执、修正后报表或 Dennis 的分类决定。
+
 ## 2026-12-23 下午｜P&L 与 CFO Scorecard 试跑安排
 
 | Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
