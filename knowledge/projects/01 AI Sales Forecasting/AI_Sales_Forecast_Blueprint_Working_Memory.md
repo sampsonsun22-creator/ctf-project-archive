@@ -1,5 +1,15 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-24｜三方流程跟进与 Actualization
+
+**月初更新范围**　取得上月实绩后，用实绩替换上月尚留在预测中的部分，后续月份的预测保持原值。常规月初更新无需重跑整版 AI Trendline。举例来说，1 月初补齐 12 月实绩时，1 月及以后各月仍沿用更新前的预测。
+
+**蓝图核对**　可用同一版本更新前后的月度明细核对两件事。先确认已结束月份与实绩一致，再核对未来月份有没有被改写。若未来月份另有业务调整，应单独记录调整依据和版本，避免与 Actualization 混在一起。这是建议的核对方法，尚无本次测试通过的记录。
+
+**跨系统依赖**　三方跟进表有 4 项关闭、7 项待确认。接口、纳入 Wing 的流程和交付时点、财周转换、AP 应用以及预算映射仍需逐项核实。12 月 29 日拟复核自然月与 o9 财周的转换，正式排期以复核结果为准。
+
+依据为 04 Project Connections 中 12 月 24 日修订的《CTF_1203_Three_Vendor_Alignment_20261203_Follow_Up(4)(1).xlsx》，包括英文流程清单、术语页的 Actualization 定义及跟进表。
+
 ## 2026-12-23 傍晚｜预测准确率与蓝图定稿前的回测
 
 依据[12 月 23 日会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-360576852ff881919bbd2823a5b20d98_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[准确率计算方式及 KPI 回测模板](https://chatgpt.com/library?file_id=libfile_fde3_f-dc29c4c8de70819180c3bb396209ecab_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[会后中英文讨论稿](https://chatgpt.com/library?file_id=libfile_fde3_f-e75623d79f0c819190565c70643b3511_15583dc88e508191963b6ed2390f4d47&account_id=personal)。以下为会后回测口径和待办。以 25:01–26:21 的澄清为准，更新本日会前稿中关于同店评分方式的开放问题。
