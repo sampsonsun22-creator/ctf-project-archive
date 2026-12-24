@@ -1,5 +1,15 @@
 # CTF 五项目共享工作记忆
 
+版本：v199 · 2026-12-24。补记 Planning Tool Phase 1 的 Level 币种、集团折算及 USD 汇率待核事项；保留下方 v198 的三方流程、演练排查与 DSC 进展。
+
+## 12 月 24 日下午｜Planning Tool Level 币种与集团折算待复测
+
+- **一期币种范围。** Vivian 在 Dry Run Support 群说明，Phase 1 不处理 TWD，当前范围为 CNY、HKD、USD。市场或实体按其 Level 币种录入，集团合并层再折算为 HKD。Winnie 提出的 HOF TW 用 TWD、HOF HK／International 用 HKD、美国用 USD，属于未来层级币种安排，不能据此认定一期已经配置。
+- **现场配置与待查问题。** Fiona 回查后表示截图所涉 Levels 当时均为 USD，集团 Level 币种为 HKD。Winnie 随后指出当前没有 USD 汇率，并怀疑这正是集团 HKD 报表显示 0 的原因。该因果关系尚未取得配置明细或修正后报表验证，只能记为待查，不写成已确认根因。
+- **复测要求。** 逐个核对 HOF TW、HOF HK、HOF International、US 及集团层的 Level 币种，补齐目标版本和期间所需汇率，再分别核本币输入、Level 报表和集团 HKD 合并结果。系统自动折算的说明不替代实际汇率、方向、期间和报表结果的复核；若一期确无 TWD，须另行确定临时录入口径及 Phase 2 处理。
+
+依据为 12 月 24 日 15:12–15:26 的 [Planning Tool Phase 1 - Dry Run Support 群截图](https://chatgpt.com/library?file_id=libfile_fde3_f-27c8d5b71d1c8191ae9e383a52fd1084_15583dc88e508191963b6ed2390f4d47&account_id=personal)。截图仅作核对依据，不计作公开备份；未见 USD 汇率补录、Level 配置清单或集团报表复测回执。
+
 版本：v198 · 2026-12-24。补记三方流程清单与 Planning Tool 下午排查结果。DSC 第七次指导会的决定和后续风险沿用下方 v197 记录。
 
 ## 12 月 24 日｜三方流程与 Planning Tool 演练

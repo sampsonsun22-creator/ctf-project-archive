@@ -1,5 +1,14 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-24 下午｜Planning Tool 币种与汇率待核
+
+| Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
+| --- | --- | --- |
+| Phase 1 币种范围 | Vivian 在 Dry Run Support 群说明，一期仅处理 CNY、HKD、USD，不含 TWD；Level 按自身币种录入，集团合并层折算为 HKD。HOF TW／HK／International 及 US 的未来币种安排尚未据此完成配置确认。 | Fiona／Novus 逐 Level 核实币种及一期临时口径；TWD 如属后续范围，另列 Phase 2 待办。 |
+| USD 汇率与集团报表 | Fiona 回查称截图所涉 Levels 当时均为 USD，集团 Level 为 HKD。Winnie 指出当前没有 USD 汇率，并怀疑这导致集团 HKD 报表显示 0；尚无修正后报表证明根因。 | 补齐目标版本、期间和方向对应的 USD 汇率，分别核本币、Level 与集团 HKD 结果。未复测前不关闭问题，也不写成系统自动折算已验证。 |
+
+依据为 12 月 24 日 15:12–15:26 的 [Planning Tool Phase 1 - Dry Run Support 群截图](https://chatgpt.com/library?file_id=libfile_fde3_f-27c8d5b71d1c8191ae9e383a52fd1084_15583dc88e508191963b6ed2390f4d47&account_id=personal)。截图仅作核对依据，不计作公开备份；USD 汇率、Level 配置和集团折算结果仍待回执。
+
 ## 2026-12-24 下午｜向 Vivian 汇报的进展与待确认事项
 
 ### 本周进展
