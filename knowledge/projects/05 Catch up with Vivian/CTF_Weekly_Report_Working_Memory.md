@@ -1,5 +1,15 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-28｜FY28 提交准备度与 AI SF 首版需求评审
+
+| Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |
+| --- | --- | --- |
+| Planning Tool FY28 准备度 | Vivian 请 Sampson 在 Teams 群逐人确认，用户能否基于本次 Dry Run 直接通过 Planning Tool 提交 FY28 预算。Progress 页新增 `Ready for Go-Live?`（仅 Yes／No）及 `Comments (required if No)`；空白只表示未回复。本轮 12 人中 8 人标记已上传、7 人标记已复核，Winnie 因汇率问题尚未复核；Huang Yuan Feng、Vicky Cui、Aaron Fung、Jay Hui 两项状态均空白。是否需要并行提交尚未决定。 | 将新增两列复制到群内权威进度表，逐人补齐答复；No 必须说明困难、缺少条件或所需支持。Vivian 另向 Aaron 了解准备情况。团队拟 12 月 30 日上午与 Dennis 逐项复核，再按实际障碍决定培训、修复或是否建议并行。 |
+| Planning Tool 待复测问题 | 库存周转件数当前按 RSV 取数，沈娜建议改用 REV，须先核批发销售及库存范围。珠宝店均库存分子已剔除钟表，分母仍须剔除 CN Watch 门店后复测。CAPEX 缺失主数据待 Novus 补齐和重传；新增类型是否属 CR、CAPEX／OPEX 合计展示仍待 Dennis。黄元凤 OTB 和 Winnie 报表均待补齐汇率后复测。 | 分库存、CAPEX、FX 三条跟踪修正证据和用户复测回执。Vivian 判断 CAPEX 问题本身不阻断整体上线，但不能据此把相关问题标为已关闭。 |
+| AI SF 首版需求清单 | 意臣 12 月 25 日提交 39 个需求号，进入 12 月 28 日至 2027 年 1 月 7 日的评审、更新与确认阶段；尚无签核。E 列 7 项标记拆成 9 个待确认问题，集中在新系列／铺货、调价、预测日历、参照店、准确率及跨系统版本。UR-02-12 写死 18 个月且不可调，与签署版 SOW §3.4 的可配置输出周期存在差异；Official Final 也须与准确率使用的人工调整前 Trendline 分开。 | Sampson／新红协调 FP&A、ICC、意臣逐项收口；Anita 先与 Wing 对齐角色及输入。请意臣说明预测跨度默认值与可配能力，补足 PT 一期线下调整和上传流程，并在蓝图定稿前返回首轮回测。需求评审计划推进至 50%、数据字典至 100% 都是计划值，不报成已完成。 |
+
+依据为 12 月 28 日[Planning Tool 会议纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-636f122915448191b82a713101aebc44_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[FY27 Dry Run／FY28 Readiness 单页](https://chatgpt.com/library?file_id=libfile_fde3_f-e13565adcdcc819181f38e6089600735_15583dc88e508191963b6ed2390f4d47&account_id=personal)、意臣 12 月 25 日的[需求清单邮件](https://chatgpt.com/library?file_id=libfile_fde3_f-5f97a5999c9c81919bdd263faaa136f6_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[W8 周报](https://chatgpt.com/library?file_id=libfile_fde3_f-91b2482182bc8191848dcbf36a82c4ad_15583dc88e508191963b6ed2390f4d47&account_id=personal)，并与共享主档 v201、AI SF 蓝图 12 月 28 日记录去重。上述会议纪要、邮件、Excel 和录音仅作核对依据，不计作公开二进制备份。
+
 ## 2026-12-24 下午｜Planning Tool 币种与汇率待核
 
 | Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |

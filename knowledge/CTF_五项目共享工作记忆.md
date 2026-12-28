@@ -1,6 +1,37 @@
 # CTF 五项目共享工作记忆
 
-版本：v199 · 2026-12-24。补记 Planning Tool Phase 1 的 Level 币种、集团折算及 USD 汇率待核事项；保留下方 v198 的三方流程、演练排查与 DSC 进展。
+版本：v201 · 2026-12-28。补记 Vivian 对 FY28 预算提交准备度的要求、Dry Run 进度和需复测的问题。
+
+## 12 月 28 日｜Planning Tool 一期，收集 FY28 预算提交准备度
+
+**Vivian 请 Sampson 在 Teams 群里向每位用户确认，基于本次 Dry Run 的实际体验，是否已准备好直接通过 Planning Tool 提交自己负责的 FY28 预算。** 以往通过邮件交给 Aaron。现阶段先收集用户反馈，尚未决定是否需要并行提交。
+
+- **Progress 页新增两列。** G 列 Ready for Go-Live? 仅选 Yes 或 No。H 列 Comments (required if No) 供用户填写。选 No 时请写清具体困难、尚缺条件或所需支持，缺说明的单独跟进。已上传、已复核和准备好正式提交要分别记录。空白代表尚未回复，不能推断 Yes 或 No。会上未另定回复截止日。原表保留 FY27 8+4，群内称“本次 Dry Run”，问题明确指向 FY28 预算。
+- **12 月 28 日截图。** 12 人中 8 人已标记上传完成，其中 7 人也已标记复核完成。Winnie 已上传，因汇率问题尚未复核。Huang Yuan Feng、Vicky Cui、Aaron Fung、Jay Hui 的两项状态均空白。新制作的 Progress 单页保留这些记录，G、H 留空待各人填写。未确认群内原表已更新或通知已发送。
+- **后续跟进。** Vivian 另向 Aaron 了解准备情况。团队拟于 12 月 30 日上午与 Dennis 逐项复核，争取本周解决。需要培训或操作说明的安排补充支持，模型尚未与模板关联的请用户尽早准备，上传耗时过长的记录实际用时并排查。仍有障碍时再评估是否建议并行。
+
+### 需复核的业务问题
+
+- **库存。** 会上反馈库存周转的件数目前按 RSV 取数，沈娜建议采用 REV。Vivian 与 Dennis 待核对批发销售和库存范围后再定。珠宝店均库存的分子已剔除钟表，分母需相应剔除 CN Watch 门店并复测。沈娜已接受 KPI 说明。
+- **CAPEX。** Sampson 已把缺失主数据发给 Novus，待补齐后由唐金科团队重传复测。新增类型是否属于 CR 仍待确认，CAPEX 与 OPEX 合计展示待 Dennis 跟进。先按集团年报提供中英分类对照，包括 Leasehold improvements（租赁物业装修）、Equipment（设备）、Machinery（机器）及 Land（土地）。Vivian 判断 CAPEX 问题本身不影响整体上线。
+- **FX。** 黄元凤的 OTB 和 Winnie 的报表均需在补齐汇率后复测。Sampson 已提醒 Aaron，待确认补录及显示结果。
+
+来源为 12 月 28 日[会议逐字稿](https://chatgpt.com/library?file_id=libfile_fde3_f-636f122915448191b82a713101aebc44_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[原始录音](https://chatgpt.com/library?file_id=libfile_fde3_f-c4465fbf2c708191bfc6521f1d56cd1a_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[进度截图](https://chatgpt.com/library?file_id=libfile_fde3_f-b9438aa9c7548191a456a9b385304d28_15583dc88e508191963b6ed2390f4d47&account_id=personal)。准备度问题见 19:09–22:31 和 25:13–25:36，后续复核见 26:11–27:10。[新增两列的 Progress 单页](https://chatgpt.com/library?file_id=libfile_fde3_f-e13565adcdcc819181f38e6089600735_15583dc88e508191963b6ed2390f4d47&account_id=personal)供复制到群内原表。
+
+前版记录：版本：v200 · 2026-12-28。补录 12 月 25 日意臣首版需求清单及 W8 周报。
+
+## 12 月 25 日｜AI Sales Forecast 进入首版需求评审
+
+**首版已交，尚待业务确认。** 《需求清单_For Review.xlsx》共 39 个需求号，供小范围评审。周报 100% 对应编写与提交，原计划 12 月 23 日、实际 12 月 25 日完成。意臣将 W8 列为 On Track。评审、更新及确认另排在 12 月 28 日至 2027 年 1 月 7 日，参与方为 FP&A、ICC 与意臣。1 月 7 日是计划结束日，未见签核记录。
+
+- **三项持续跟进。** 韩慧列明流程角色及审批人、滚测时序、准确率仍待确认。她预计主流程不变，角色分工可能调整。延续 12 月 23 日安排，Anita 先与 Wing 对齐，Sampson 协调业务反馈及三方输入输出、颗粒度和耗时。仍需向意臣跟进蓝图定稿前的首轮回测。
+- **清单的 E 列。** 7 项需求标注待确认，拆开共 9 个问题，涉及新系列及铺货、调价、预测日历、参照店清单、准确率验收与追踪、跨系统版本映射。与邮件三项及 12 月 24 日三方跟进表有交叉，分别统计。空白项仍需审阅。
+- **优先核对。** UR-02-12（D23）规定 18 个月固定且不可调，签署版 SOW §3.4 要求用户可设输出周期。Anita 曾表示 18 个月足够日常使用，现有材料未显示取消可配置能力已获批准。另需区分 UR-04-03 的 Official Final 与准确率使用的人工调整前 Trendline。
+- **计划与进度。** 截至 12 月 25 日，数据字典 50%、模型详细设计 30%、设计方案框架 50%。意臣下周计划将需求评审推进至 50%，数据字典 100%，蓝图和模型详细设计各 40%，设计文档 15%。蓝图编写及提交更新计划至 2027 年 1 月 8 日，签核另核。
+
+来源为意臣韩慧 12 月 25 日 10:17 的[需求清单邮件及内附 Excel](https://chatgpt.com/library?file_id=libfile_fde3_f-5f97a5999c9c81919bdd263faaa136f6_15583dc88e508191963b6ed2390f4d47&account_id=personal)、18:01 的[W8 周报及两张进度表](https://chatgpt.com/library?file_id=libfile_fde3_f-91b2482182bc8191848dcbf36a82c4ad_15583dc88e508191963b6ed2390f4d47&account_id=personal)，另核对[10 月 8 日签署版 SOW 第 3.4 节](https://chatgpt.com/library?file_id=libfile_fde3_f-1728935957108191b05a715d289c9df7_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+前版记录：版本：v199 · 2026-12-24。补记 Planning Tool Phase 1 的 Level 币种、集团折算及 USD 汇率待核事项；保留下方 v198 的三方流程、演练排查与 DSC 进展。
 
 ## 12 月 24 日下午｜Planning Tool Level 币种与集团折算待复测
 
