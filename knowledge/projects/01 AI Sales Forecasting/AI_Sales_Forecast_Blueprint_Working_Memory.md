@@ -1,5 +1,31 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-28 傍晚｜39 条需求财务逐条复核与一期收入分工提案
+
+依据[财务复核底稿](https://chatgpt.com/library?file_id=libfile_fde3_f-13d835941c8481918ac403e0aa36cb49_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[39 条中英文建议反馈稿](https://chatgpt.com/library?file_id=libfile_fde3_f-f3849f0ebbd88191868bcae9e6fd714f_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[需求清单中英文批注版](https://chatgpt.com/library?file_id=libfile_fde3_f-7e3f615072bc81919c6d67bf2c24a735_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[收入分工中英文提案](https://chatgpt.com/library?file_id=libfile_fde3_f-9b3c1dae3bfc81919e27aaff36690270_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[12 月 30 日财务内部讨论稿](https://chatgpt.com/library?file_id=libfile_fde3_f-34b8533f69788191b0e4197021d389fb_15583dc88e508191963b6ed2390f4d47&account_id=personal)。以下均为财务内部复核和会议建议，不表示 Ivy、Anita、Vivian、意臣或三方已经签认。
+
+### 需求清单的复核状态
+
+- **39 条已逐条检查。** 内部判断为可保留 4 条、需补充 9 条、需修订 7 条、原意见为空 19 条；按处理阶段分为优先确认 16 条、蓝图细化 17 条、测试验证 6 条。分类用于安排讨论次序，不替代业务批准、SOW 变更或验收。
+- **两个外发层次要区分。** 完整建议稿已为 39 个需求号分别给出中文及英文建议；《需求清单_For_Review(2)》则在中英文 F 列各保留 22 条现有批注，其余行为空。后续外发前应确认采用完整 39 条建议还是只同步原来已有的 22 条，不能把空白理解为无需复核。
+- **六组签认前议题。** 财务复核把开放项归为预测与同店、收入与损益表、范围与版本、预测补实、分配与审批、评分与追踪。重点仍包括独立 RSV 与 Qty×ASP 的交叉核对、18 个月固定跨度与 SOW 可配置要求的冲突、历史版本恢复、Actualization 时点、RSV／Qty 差额分别核平，以及模型评分版和业务下发版分开。
+
+### 一期收入预测与系统分工提案
+
+**建议框架。** AI SF 提供基础收入预测，FP&A 在 Planning Tool 只调整基础预测尚未涵盖的差额并核对损益表，DSC／o9 提供库存及补货参考。直营及寄售收入建议由 AI SF 按对应规则由 RSV 换算；批发基础收入建议结合 RSV、加盟商历史取货节奏、库存假设及批发结算价估算。
+
+**防止重复计算。** Planning Tool 建议只处理预测未涵盖的取货跨月、开关店等业务差额；回仓仅在确实冲减收入时列为调整。积分、加盟结算、递延等会计调整单列。最终 REV 在 Planning Tool 汇总为直营收入、寄售收入、批发基础收入、批发业务调整及会计调整，并保留渠道明细以核对每月损益表收入。
+
+**12 月 30 日会议仍需决定。**
+
+1. 是否能按月取得加盟商取货计划；没有计划时是否先采用基础预测；
+2. 哪些取货差额由 FP&A 在 Planning Tool 调整；
+3. 哪些回仓情形会冲减收入；
+4. 是否保留各渠道明细并按月核对收入总额；
+5. 意臣能否在 UR-02-03 及相关输入中实现上述批发基础收入测算，DSC 库存和补货信息的实际可用粒度与时点是什么。
+
+前版关于“批发尚未定案”的历史判断继续保留；本节只把新的可讨论方案及其开放决策记录下来。
+
 ## 2026-12-28｜首版需求清单与 W8 周报
 
 来源为意臣韩慧 12 月 25 日 10:17 的[需求清单邮件及内附 Excel](https://chatgpt.com/library?file_id=libfile_fde3_f-5f97a5999c9c81919bdd263faaa136f6_15583dc88e508191963b6ed2390f4d47&account_id=personal)、18:01 的[W8 周报及两张进度表](https://chatgpt.com/library?file_id=libfile_fde3_f-91b2482182bc8191848dcbf36a82c4ad_15583dc88e508191963b6ed2390f4d47&account_id=personal)，另核对[10 月 8 日签署版 SOW 第 3.4 节](https://chatgpt.com/library?file_id=libfile_fde3_f-1728935957108191b05a715d289c9df7_15583dc88e508191963b6ed2390f4d47&account_id=personal)。

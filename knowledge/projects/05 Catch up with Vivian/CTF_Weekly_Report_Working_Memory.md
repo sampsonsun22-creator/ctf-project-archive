@@ -1,5 +1,19 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-28 傍晚增量｜AI SF 财务复核与收入分工提案
+
+**本周进展**
+
+- 已对意臣首版 39 条需求逐条做财务复核：4 条可保留、9 条需补充、7 条需修订、19 条原批注为空；其中 16 条需优先确认、17 条进入蓝图细化、6 条通过测试验证。完整中英文建议稿已覆盖 39 条；另一个中英文批注版各有 22 条现有 Comments。两版用途需在外发前确认。
+- 已形成一期收入预测内部提案：AI SF 负责基础预测，Planning Tool 负责差额调整和 P&L 对账，DSC／o9 提供库存及补货参考。建议 AI SF 将直营、寄售 RSV 换算为收入，并尝试估算批发基础收入；PT 只补未纳入基线的取货跨月、开关店等差额，会计调整单列。
+
+**风险与待决**
+
+- 上述内容为 12 月 30 日供 Ivy、Anita、Vivian 讨论的建议，不是已批准方案。需确认批发取货计划能否按月取得、无计划时的替代方法、FP&A 调整范围、回仓冲减条件，以及渠道明细和月度 P&L 对账要求。
+- 需求签认前仍需集中处理六组问题：预测与同店、收入与损益表、范围与版本、Actualization、分配与审批、评分与追踪。18 个月固定跨度、历史版本恢复、评分版与下发版分离仍与既有 SOW／财务要求存在待对齐点。
+
+来源：[财务复核底稿](https://chatgpt.com/library?file_id=libfile_fde3_f-13d835941c8481918ac403e0aa36cb49_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[完整中英文建议稿](https://chatgpt.com/library?file_id=libfile_fde3_f-f3849f0ebbd88191868bcae9e6fd714f_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[收入分工提案](https://chatgpt.com/library?file_id=libfile_fde3_f-9b3c1dae3bfc81919e27aaff36690270_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[12 月 30 日讨论稿](https://chatgpt.com/library?file_id=libfile_fde3_f-34b8533f69788191b0e4197021d389fb_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
 ## 2026-12-28｜FY28 提交准备度与 AI SF 首版需求评审
 
 | Vivian 需要掌握的事项 | 已核实情况 | 责任与下一步 |

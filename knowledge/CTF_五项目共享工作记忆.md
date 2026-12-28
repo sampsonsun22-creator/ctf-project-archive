@@ -1,6 +1,22 @@
 # CTF 五项目共享工作记忆
 
-版本：v201 · 2026-12-28。补记 Vivian 对 FY28 预算提交准备度的要求、Dry Run 进度和需复测的问题。
+版本：v209 · 2026-12-28。补入 AI SF 39 条财务复核及一期收入预测分工提案。
+
+## 2026-12-28 傍晚｜AI SF 39 条财务复核与一期收入预测提案
+
+下午新增的[财务复核底稿](https://chatgpt.com/library?file_id=libfile_fde3_f-13d835941c8481918ac403e0aa36cb49_15583dc88e508191963b6ed2390f4d47&account_id=personal)对首版 39 个需求号逐条核验；[完整中英文建议稿](https://chatgpt.com/library?file_id=libfile_fde3_f-f3849f0ebbd88191868bcae9e6fd714f_15583dc88e508191963b6ed2390f4d47&account_id=personal)为每条提供对应建议，[需求清单中英文批注版](https://chatgpt.com/library?file_id=libfile_fde3_f-7e3f615072bc81919c6d67bf2c24a735_15583dc88e508191963b6ed2390f4d47&account_id=personal)则各保留 22 条现有 Comments。内部判断为可保留 4、需补充 9、需修订 7、原意见为空 19；处理阶段为优先确认 16、蓝图细化 17、测试验证 6。数字用于安排复核，不代表需求已签认。
+
+签认前问题归为六组：预测与同店、收入与损益表、范围与版本、预测补实、分配与审批、评分与追踪。继续重点核实独立 RSV 与 Qty×ASP、18 个月固定跨度与 SOW 可配置要求、历史版本恢复、Actualization 的 T+1 与工作日定义、RSV／Qty 差额分别核平，以及模型评分版和业务下发版分开。
+
+### 一期收入分工的建议版本
+
+依据[中英文收入提案](https://chatgpt.com/library?file_id=libfile_fde3_f-9b3c1dae3bfc81919e27aaff36690270_15583dc88e508191963b6ed2390f4d47&account_id=personal)和[12 月 30 日财务内部讨论稿](https://chatgpt.com/library?file_id=libfile_fde3_f-34b8533f69788191b0e4197021d389fb_15583dc88e508191963b6ed2390f4d47&account_id=personal)，建议由 AI SF 测算基础收入，FP&A 在 Planning Tool 调整差额并核对损益表，DSC／o9 提供库存及补货参考。直营、寄售建议由 AI SF 按规则从 RSV 换算；批发基础收入建议结合 RSV、历史取货节奏、库存假设和批发结算价估算。
+
+Planning Tool 只调整基础预测未涵盖的取货跨月、开关店等差额；回仓仅在冲减收入时列入调整。积分、加盟结算、递延等会计调整单列。最终 REV 在 PT 汇总并保留渠道明细作月度 P&L 对账，避免 AI SF 与 PT 对同一业务影响重复计入。
+
+此方案拟供 12 月 30 日 Ivy、Anita、Vivian 内部讨论，尚未获批。会议需确认：加盟商取货计划能否按月取得、没有计划时是否沿用基础预测、FP&A 调整哪些取货差额、回仓何时冲减收入，以及是否保留渠道明细和月度核对。财务确认后，Sampson 再向意臣反馈批发测算、调整范围及收入核对要求。
+
+前版记录：版本 v208 · 2026-12-28。补入 Planning Tool FY28 Readiness 及首版 AI SF 需求清单。
 
 ## 12 月 28 日｜Planning Tool 一期，收集 FY28 预算提交准备度
 
