@@ -1,6 +1,18 @@
 # CTF 五项目共享工作记忆
 
-版本：v209 · 2026-12-28。补入 AI SF 39 条财务复核及一期收入预测分工提案。
+版本：v210 · 2026-12-29。补入 AI SF 时间口径示例及蓝图待办。
+
+## 2026-12-29 上午｜AI SF 预测系统需求及流程对齐
+
+**UR-02-04 仍待 FP&A 确认（16:06–20:47）。** 会上要求意臣用同一组数据展示 Planning Tool、Power BI 和 DSC 三种结果。讨论方向为 AI SF 业务侧使用自然月、自然周，Planning Tool 按自然月汇总，Power BI 周报保留周一至周日，交付 DSC 时按 o9 零售日历确定财周和财月。Sampson 和新红会后先与意臣核对说法，再向 Ivy 展示并同步 Anita。日明细用于跨月归属，模型底层粒度、PT 实际传输粒度、DSC 是否需要单独传财月字段仍需核实。PT 一期无自动集成的既有安排未变。
+
+**[跨月周示例](https://chatgpt.com/library?file_id=libfile_fde3_f-bc0f78c8d0908191b420476bb7dfaa35_15583dc88e508191963b6ed2390f4d47&account_id=personal)。** o9 日历样本 v20260604 第 05 表第 275–281 行显示，2026/12/28 至 2027/01/03 均归 W40-2026、M10-2026。模拟同店同版本周 RSV 10,000 元，前四天合计 4,000 元归 12 月，后三天 6,000 元归 1 月。Power BI 与 DSC 均保留整周 10,000 元。金额仅为演示，按日归属，不预设平均分配或正式日系数。
+
+**蓝图与依赖。** 意臣需考虑没有历史基线的全新品类如何选店和分摊预算。与 Anita 复核 B/C 仓支持对加盟批发的适用范围、时间和销量增量，分清促销与供货影响。Wing 团队参与方式和各节点职责仍待内部核实，再决定元旦后三方会议安排。两周仅为举例，未批准延期。
+
+依据 [12 月 29 日会议转写](https://chatgpt.com/library?file_id=libfile_fde3_f-d1f5d60ab6588191af41c452b954555b_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[录音相关段落](https://chatgpt.com/library?file_id=libfile_fde3_f-911d701618e48191802d54979a450af4_15583dc88e508191963b6ed2390f4d47&account_id=personal)和[需求清单第 15 行](https://chatgpt.com/library?file_id=libfile_fde3_f-7e3f615072bc81919c6d67bf2c24a735_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
+前版记录为 版本：v209 · 2026-12-28。补入 AI SF 39 条财务复核及一期收入预测分工提案。
 
 ## 2026-12-28 傍晚｜AI SF 39 条财务复核与一期收入预测提案
 

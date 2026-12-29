@@ -1,5 +1,20 @@
 # 周大福周报与 Vivian Catch-up 工作记忆
 
+## 2026-12-29 上午增量｜AI SF 需求与流程对齐
+
+**会议结论与待确认**
+
+- AI SF 与 Planning Tool 的规划口径继续按自然月、自然周；Power BI 需要保留 Monday–Sunday 的周视图；只有交付 DSC／o9 时才转换为 retail calendar 的财周、财月。跨月周须先按日明细归属月份，再在不同系统展示同一周总额。会议要求用一个完整示例同时展示 Planning Tool、Power BI 与 DSC 的结果，模型底层粒度、PT 实际传输粒度及 DSC 是否另传财月字段仍需确认。
+- 全新品类（从未有历史销售的 category）与已有品类下的新系列分开处理。全新品类可先作为 Planning Tool 的预算 placeholder，但当门店趋势线全部为零时，AI SF 不能直接按历史趋势拆店；需要另定适用门店、参考总量、门店标签或其他分配依据。该场景应写入需求与蓝图，不能假设自动均分已获批准。
+- 加盟商 B/C 仓支持应按类似长期活动的量效曲线评估：先确认受影响的加盟门店、货类和持续时间，再观察前几周较高、随后递减的净增量；它主要影响 Qty／RSV，不应自动改变 ASP 或 Discount，除非同时存在促销。需与 Anita 进一步确认历史样本、门店范围、货类和曲线。
+- Wing／零售运营团队的角色、流程和输入仍待 Anita 返岗后确认。Finance、ICC 与意臣先整理流程和模型问题，元旦后再决定是否召开三方正式对齐会；若 Wing 依赖导致需求确认或排期延后，应记录原因、影响周期和同意的调整日期，不归因于系统执行问题。
+
+**本周下一步**
+
+Sampson 与新红先统一 calendar 与 retail calendar 的示例口径，再向 Ivy 展示；跟进 Anita 与 Wing 的安排，补齐全新品类分配和 B/C 仓量效曲线问题，并把尚未确认的依赖保留在需求清单中。准确率评估仍按 SOW 准备，不能将本次会议讨论视为已签认 KPI。
+
+来源：[12 月 29 日需求及流程对齐智能纪要](https://chatgpt.com/library?file_id=libfile_fde3_f-d1f5d60ab6588191af41c452b954555b_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[会议录音](https://chatgpt.com/library?file_id=libfile_fde3_f-911d701618e48191802d54979a450af4_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[跨月周换算示例](https://chatgpt.com/library?file_id=libfile_fde3_f-bc0f78c8d0908191b420476bb7dfaa35_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
 ## 2026-12-28 傍晚增量｜AI SF 财务复核与收入分工提案
 
 **本周进展**

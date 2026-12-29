@@ -1,5 +1,20 @@
 # AI Sales Forecast 蓝图清单与翻译工作记忆
 
+## 2026-12-29 上午｜AI SF 预测系统需求及流程对齐
+
+**UR-02-04 仍待 FP&A 确认（16:06–20:47）。** 会上要求意臣用同一组数据展示 Planning Tool、Power BI 和 DSC 三种结果。讨论方向为 AI SF 业务侧使用自然月、自然周，Planning Tool 按自然月汇总，Power BI 周报保留周一至周日，交付 DSC 时按 o9 零售日历确定财周和财月。Sampson 和新红会后先与意臣核对说法，再向 Ivy 展示并同步 Anita。日明细用于跨月归属，模型底层粒度、PT 实际传输粒度、DSC 是否需要单独传财月字段仍需核实。PT 一期无自动集成的既有安排未变。
+
+**[跨月周示例](https://chatgpt.com/library?file_id=libfile_fde3_f-bc0f78c8d0908191b420476bb7dfaa35_15583dc88e508191963b6ed2390f4d47&account_id=personal)。** o9 日历样本 v20260604 第 05 表第 275–281 行显示，2026/12/28 至 2027/01/03 均归 W40-2026、M10-2026。模拟同店同版本周 RSV 10,000 元，前四天合计 4,000 元归 12 月，后三天 6,000 元归 1 月。Power BI 与 DSC 均保留整周 10,000 元。金额仅为演示，按日归属，不预设平均分配或正式日系数。
+
+**其他蓝图事项。**
+
+- 选版与拆分（00:01–02:51）。示例流程为 Power BI 查看与选择趋势线，PT 调整定稿，AI SF 按指定趋势线拆至门店，门店复核后再拆周交付 DSC。V0A、V3 Final 等为演示名称，正式版本规则待三方书面核对。
+- 全新品类（02:51–07:44）。Ivy 提出将尚未上市、没有历史销售的品类纳入蓝图。PT 可先预留预算，门店趋势线全为零时须另定适用门店和分配依据。参考门店总销售、限定门店后均分均为候选，未定案。全新品类与已有品类下的新系列分开处理。
+- B/C 仓支持（08:15–15:13）。与 Anita 确认加盟批发受影响门店、货类、持续时间及每周净增量。可参考长周期活动曲线，验证是否前高后低及基期影响如何剔除。供货支持本身不预设降价或折扣，与同期促销分开评估。价格带规则另核。
+- 角色、排期和模型（20:57–29:28）。待 Anita 反馈 Wing 团队的参与安排。Finance 与 ICC 先梳理流程、分工和版本，再视需要于元旦后安排三方讨论。业务变化若影响进度应记录原因和日期，会上提到的两周仅为举例。意臣拟按 SOW 准备准确率评估及维度拆分，具体评分仍待核。后续结合业务场景和底层数据复核模型设计。
+
+依据 [12 月 29 日会议转写](https://chatgpt.com/library?file_id=libfile_fde3_f-d1f5d60ab6588191af41c452b954555b_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[录音相关段落](https://chatgpt.com/library?file_id=libfile_fde3_f-911d701618e48191802d54979a450af4_15583dc88e508191963b6ed2390f4d47&account_id=personal)和[需求清单第 15 行](https://chatgpt.com/library?file_id=libfile_fde3_f-7e3f615072bc81919c6d67bf2c24a735_15583dc88e508191963b6ed2390f4d47&account_id=personal)。
+
 ## 2026-12-28 傍晚｜39 条需求财务逐条复核与一期收入分工提案
 
 依据[财务复核底稿](https://chatgpt.com/library?file_id=libfile_fde3_f-13d835941c8481918ac403e0aa36cb49_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[39 条中英文建议反馈稿](https://chatgpt.com/library?file_id=libfile_fde3_f-f3849f0ebbd88191868bcae9e6fd714f_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[需求清单中英文批注版](https://chatgpt.com/library?file_id=libfile_fde3_f-7e3f615072bc81919c6d67bf2c24a735_15583dc88e508191963b6ed2390f4d47&account_id=personal)、[收入分工中英文提案](https://chatgpt.com/library?file_id=libfile_fde3_f-9b3c1dae3bfc81919e27aaff36690270_15583dc88e508191963b6ed2390f4d47&account_id=personal)及[12 月 30 日财务内部讨论稿](https://chatgpt.com/library?file_id=libfile_fde3_f-34b8533f69788191b0e4197021d389fb_15583dc88e508191963b6ed2390f4d47&account_id=personal)。以下均为财务内部复核和会议建议，不表示 Ivy、Anita、Vivian、意臣或三方已经签认。
