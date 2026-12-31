@@ -1,6 +1,89 @@
 # CTF 五项目共享工作记忆
 
-版本：v220 · 2026-12-31。按 Sampson 已发的 Dry Run 复盘邮件更新 Planning Tool 一期 FY28 预算提交、上线审批及支持安排。
+版本：v223 · 2026-12-31。补记 AI Sales Forecast W9 周报，更新蓝图首版排期及数据字典范围。此前 Planning Tool 上线审批与预算排期记录保留在下方。
+
+## 2026-12-31｜AI Sales Forecast 第 9 周（12 月 28–31 日）
+
+来源为韩慧（Hui Han）12 月 31 日发送的[意臣 W9 周报](https://chatgpt.com/library?file_id=libfile_fde3_f-47ef1a98d4d48191851d05c88b8bfcdb_15583dc88e508191963b6ed2390f4d47&account_id=personal)，含本周进展和下周计划两张表。
+
+- **意臣将本周八项工作均列为 On Track。** 需求清单评审、更新和确认完成 50%，待 FP&A 与 ICC 反馈，计划于 2027 年 1 月 7 日结束。蓝图首版完成 30%，计划提交日从 W8 的 1 月 8 日改为 **1 月 11 日**，尚未确认签核日。
+- **上游数据字典编制和提交为 100%，仍待评审。** 该数字不能用于判断模型输出、下游接口等其他范围的完成情况。12 月 30 日收到新数据，需替换原销售表。数据探查完成 10%，计划 1 月 8 日完成。
+- **下周评审。** 1 月 4 日计划与 FP&A 评审业务场景和模型逻辑，1 月 5 日与 ICC 评审模型设计及数据需求。模型详细设计本周实际 50%，下周计划栏填 40%，口径待意臣澄清。
+- **财务跟进。** 12 月 30 日确认的三渠道基础收入换算、批发月度净调整和关账调整单列继续有效。新系列增量预测仍待试算。本周报未说明意臣是否已将这些内容写入蓝图。
+
+版本：v222 · 2026-12-31。补记 Planning Tool 一期上线审批进展、UAT 签署依据及深圳和上海的 ICC 支持请求。FY27 9+3F 与 FY28 Budget 版本排期沿用下方 Vivian 13:52 的修订表。
+
+## 12 月 31 日｜Planning Tool Phase 1 上线申请与 ICC 支持
+
+**Ivy 支持推进。Vivian 已向 Patrick Cheung（PC）和 Karen Yih 提交上线申请，计划获批后于 2027 年 1 月 4 日（周一）上线。** 本邮件链未见两位最终批准。1 月 6 日（周三）是各市场向 Corporate FP&A 首次提交 FY28 Budget Topline 的日期，具体截止时刻仍待确认。
+
+- **审批进展。** Vivian 于 12 月 22 日首次请求批准。Patrick 当日 10:52 回复 “Thanks Vivian.”，仅确认收到。12 月 31 日 11:50，Vivian 将 Dry Run 结果发给 Patrick 和 Karen，抄送 Lydia 和 Ivy，说明关键上线条件已满足，再次申请批准。正式上线公告待获批后发出。
+- **Dry Run 结论。** 应 Ivy 要求，FP&A 自行上传 FY27 Prelim 9+3 底稿，原计划由 Novus 代传。Vivian 确认演练已完成，Novus 已按需处理发现的问题，FP&A 用户反馈已准备好通过 Planning Tool 提交 FY28 预算。Ivy 已听取结果并同意推进。此前复盘列出的销量、库存周转、报表单位等具体核对事项仍按各自复核结果跟进。
+- **技术支持。** Vivian 于 11:55:58 转发给 Lydia，抄送 Sampson。因深圳团队此前遇到 Wi-Fi 或系统访问不畅，Vivian 请 Lydia 协调 ICC 在 1 月 4 日当周为**深圳、上海**两地提供待命支持，或提供可直接联系的 ICC 同事，重点保障 **1 月 6 日** FP&A 登录和访问。本邮件未见 Lydia 确认人员或排班。ICC 的网络与登录支持与 Novus 的系统操作及上传支持分别跟进。
+
+### Vivian 于 12 月 22 日汇报的五项上线准备
+
+| 项目 | 已有依据及适用范围 |
+|---|---|
+| UAT | Vivian 明确确认 **Ivy 和 Lydia 已于 12 月 4 日签署一期 UAT**。该邮件补充了此前会议表态和签署请求的后续结果。原始签署回邮未随本次转发附上。 |
+| 主数据 | 已按这次上线范围上传，包括 A&P 和 Professional Fee 相关 COA、部门、成本中心和费用筛选项。后续新增及个别缺失项另行跟进。 |
+| 历史数据 | FY26 Actual 已上传。FY27 Prelim 9+3 由 FP&A 在 Dry Run 上传，12 月 31 日已确认演练完成。各科目的对账差异仍按后续核对记录处理。 |
+| 培训 | 12 月 18 日已完成终端用户培训并录制，用户手册已发放。 |
+| 账号与 SSO | 12 月 22 日汇报时，20 个编辑许可中已确定 18 个编辑名额，另有 16 名只读用户，SSO 已完成。用户明细以权限名单为准，深圳访问问题继续单独跟进。 |
+
+**UAT 数量口径。** 7 份工作簿共登记 44 项。签署前处理的 40 项包括 19 项实际修复（2 Critical、3 P1、14 P2）、14 项符合原设计和 7 项重复。另有 4 项一期范围外的功能请求，其中 IT Life 已额外处理，其余 3 项留待二期设计评估。故邮件截图汇总为 41 项 Fixed、3 项二期待评估、0 项 Open。该统计只覆盖 UAT，不能用来判断 Dry Run 的后续事项均已关闭。
+
+**来源。** [Vivian 转发《Planning Tool Phase 1 - Status Update and request for Go-Live approval pls》](https://chatgpt.com/library?file_id=libfile_fde3_f-21dd39814e048191913611dab3a8aee4_15583dc88e508191963b6ed2390f4d47&account_id=personal)，含 12 月 22 日及 31 日邮件和三张内嵌图。时间按香港／上海时间。两张 10 月 28 日的准入条件与里程碑截图记录原计划，其中 12 月 21 日为当时的目标签核日。最新上线目标按 12 月 31 日邮件记录。
+
+前版记录：版本：v221 · 2026-12-31。按 Vivian 13:52 发给 Aaron 的修订邮件，更新 Planning Tool 一期 FY27 9+3F 与 FY28 Budget 提交排期、评审版本及 Finance Systems 分工。
+
+## 12 月 31 日｜FY27 9+3F 与 FY28 Budget 提交排期修订
+
+Vivian 请 Aaron 按修订表更新，抄送 Sampson。以下为 **2027 年 1–2 月工作排期**，版本命名为 Vivian 提议。后续排期优先参考 13:52 邮件最上方的修订表。邮件链旧表、上午会议讨论及 Novus 支持时段分别保留原有用途。尚未见 Aaron 向全体市场发布最终版或 Patrick、Karen 批准上线的回执。
+
+### FY28 Budget｜评审和提交用哪个版本
+
+V1、V2 分别供 Ivy、Karen 评审 Topline。V3、V4 分别供 Ivy、Karen 评审 P&L、资产负债表及现金流。V5 供 Sonia 和 Kent 评审 P&L。评审使用当时的版本，市场根据意见在后续版本更新。表中 18:00 指相应操作的计划时间，评审时间另看会议安排。
+
+| 计划日期 | 评审及提交安排 |
+|---|---|
+| 1 月 6–7 日 | 6 日全部市场首次提交 V1A，**18:00 或 EOB 待确认**。同日 Karen 的 Bi-weekly Leadership 材料评审另待确认。7 日 Ivy 看 V1A，市场按意见于 18:00 更新 V1B。 |
+| 1 月 8、11 日 | 8 日 Karen 首轮看 V2A，市场 18:00 更新 V2B。11 日 Karen 第二轮看 V2B，市场 18:00 更新 V2C。上午讨论及旧表提到若无改动，V2B 与 V2C 数字相同。修订表仍列 V2C。 |
+| 1 月 20–21 日 | 20 日 18:00 各市场在 V3A 提交完整 P&L 至 HQ，库存交 Elsie。21 日 Ivy 看 V3A，18:00 按 Ivy 和 Elsie 意见在 V3B 更新 P&L 与库存。 |
+| 1 月 25 日 | 暂列 18:00 在 V4A 提交 B/S、Cashflow 及 NOP to NP。时间和分工均待确认，原表列 Arthur & Jay、Aaron & Yetta 两组候选人。 |
+| 1 月 27–28 日 | Karen 两轮 P&L 评审分别看 V4A 和 V4B。市场分别于当日 18:00 更新 V4B 和 V4C，范围含 P&L、库存与 OTB、B/S、Cashflow、CAPEX 及费用模板。 |
+| 1 月 29 日、2 月 1 日 | Karen 分两轮看现金流、OTB 和库存。两次均在当日 18:00 按意见更新，依次用 V4D、V4E，仅列 Inventories & OTB、B/S、Cashflow。 |
+| 1 月 29 日、2 月 2–3 日 | Karen 于 1 月 29 日和 2 月 2 日评审两轮预算 Deck。2 月 3 日 Sonia 和 Kent 看 **V5A P&L**。 |
+
+- V1A 至 V2C 的七个提交模块为 Store Count、Store Concept、Topline、Signature Collection RSV、SSSG、Revenue、NGP。
+- V3A／V3B 市场填报范围列 SG&A & Other Income、Inventories & OTB、B/S、Cashflow、CAPEX 及 A&P、Professional Fee 等费用模板。**V2C 的门店数、RSV、REV、NGP 能否定稿并锁定仍待确认**。需厘清上述 B/S、Cashflow 与 1 月 25 日 V4A 专项提交的衔接。
+
+### Finance Systems｜修订表明确列出的四次版本复制
+
+| 计划时间 | 复制已定稿的来源版本 | 范围及用途 |
+|---|---|---|
+| 1 月 8 日 09:00 | V1B → V2A | Topline 七个模块，供 Karen 首轮评审 |
+| 1 月 12 日，未列时刻 | V2C → V3A | 全模块，供市场编报完整 P&L |
+| 1 月 22 日 18:00 | V3B → V4A | 全模块，供 Karen 评审 |
+| 2 月 2 日 18:00 | V4E → V5A | 全模块，供 Sonia 和 Kent 评审 |
+
+以上四项归 Finance Systems。Novus 代操作、其他修订版的复制或锁定方式及权限分工仍需与 Dennis 确认。
+
+### FY27 9+3F｜12 月实际化与两套 OTB 的衔接
+
+- 1 月 5 日各市场含电商准备实际 RSV 瀑布分析、每周趋势并与 Aaron 评审。8 日各市场准备 REV 瀑布分析，提交 12 月实际化及 9+3F Topline（RSV、Rev、Qty、ASP、COGS、NGP），HQ 将含 COGS 的数据交陆卓君测算 9+3F OTB。
+- **1 月 11 日 EOB**，全部市场含电商在 **FY27 9+3** 情景提交含 12 月实际的修订版 RF P&L，覆盖 P&L、库存与 OTB、B/S、现金流、CAPEX 及费用模板。与当日 18:00 的 FY28 V2C 分开。提交 HQ 并与 Ivy 评审暂列 11 日，可能改至 12 日，待确认。11 日另列 HQ 的 12 月实际 RSV／QTY／ASP 供 OTB 使用（Caroline）。
+- 1 月 12 日陆卓君向市场发送 **9+3F OTB**，同日 HQ 向陆卓君提供 **FY28 Topline（含 COGS）**，用于编制 **1 月 15 日** 发给市场的 **FY28 Budget OTB**。12 日另有 NGPM／NOP 瀑布分析。
+- 1 月 14 日各市场将 **9+3F 库存**交 HQ（Elsie），与 Ivy 评审。修订表未列具体时刻。15 日 HQ 安排 9+3F 现金流、月中 OTB 及库存评审，以及月度现金流和资产负债表评审。
+
+### 12 月 31 日上午协调会补充｜Sampson 跟进
+
+- Vivian 请 Sampson 在 Teams 提前提醒大家，预算工作继续在线下完成，正式启用后改在 Planning Tool 提交，取代原来邮件发给 Aaron 的提交步骤。正式上线通知须等批准。此处只记录沟通要求，尚未确认提醒已发出。
+- 拟约 Dennis 和 Vivian 于 1 月 4 日讨论系统配合。请 Dennis 先建 FY28 Budget 情景，内地 FY27 8+4 销量核实并按需修正前暂缓复制。另需核对按轮次复制、锁定和用户编辑权限，以及如何仅开放 Actual 情景的 12 月数据上传、保护以前月份，并让 FY27 9+3 引用该月实际数。Actual 的上传操作和 9+3 的业务提交分开跟进。会议时间及系统设置尚待落实。
+
+**来源。** [Vivian 12 月 31 日 13:52 修订邮件《FY27 9+3F Rolling Forecast + FY28 Budget Key dates of submission》](https://chatgpt.com/library?file_id=libfile_fde3_f-e2bda1aff2008191834364b34e71f459_15583dc88e508191963b6ed2390f4d47&account_id=personal)；[上午 FY28 预算提交流程及排期协调会转写](https://chatgpt.com/library?file_id=libfile_fde3_f-7a56f69848008191b5bc74e603d2ad90_15583dc88e508191963b6ed2390f4d47&account_id=personal)（01:02–02:38、05:19–07:26、21:12–23:58、24:53–28:32）。
+
+前版记录：版本：v220 · 2026-12-31。按 Sampson 已发的 Dry Run 复盘邮件更新 Planning Tool 一期 FY28 预算提交、上线审批及支持安排。
 
 ## 12 月 31 日｜Planning Tool 试运行结论及 FY28 预算提交
 
